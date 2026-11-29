@@ -8346,5 +8346,668 @@
     ],
     "announce": "Happy Thanksgiving. Next practice: Sunday Nov 29, 4:00 PM. Full week ahead, no game until Thursday Dec 10 vs Christ Prep. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
     "updated": 1795654764614
+  },
+  {
+    "id": "2026-11-29",
+    "date": "2026-11-29",
+    "start": "16:00",
+    "focus": "Overload the Zone: Install Iowa, Pack Line and Ball Security",
+    "tagline": "Overload the zone. Talk on every pass. Take care of the ball.",
+    "items": [
+      {
+        "mins": 5,
+        "title": "Circle Up",
+        "note": "Full week, no game until Thursday Dec 10 vs Christ Prep. This week we fix our worst number from the last two games, and we add the overload, Iowa and Walker back in. Today: the overload and Iowa against the 2-3. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "visual": {
+          "circle": [
+            280,
+            300,
+            70,
+            8
+          ],
+          "c": {
+            "Head": [
+              280,
+              300
+            ]
+          },
+          "coach": "Head coach in the middle: no game until Dec 10, name the one number we fix this week, today is the overload and Iowa. Assistants grab balls and set up for Oregon Passing."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Game Warmup",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Three days off. Get the legs back.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                340,
+                80
+              ],
+              "b": [
+                340,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                450,
+                80
+              ],
+              "b": [
+                450,
+                385
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Dynamic warmup, baseline to half court and back. Captains call every move.",
+          "coach": "Captains run it. Head coach on the sideline watching energy and the clock. Assistants set out balls for Oregon Passing."
+        }
+      },
+      {
+        "mins": 6,
+        "title": "Oregon Passing",
+        "note": "Ball security. Call the name before you pass. Pass must hit the hands. 2-minute rounds, beat the last round. Bad pass or silent pass is a redo.",
+        "visual": {
+          "o": {
+            "1": [
+              130,
+              330
+            ],
+            "2": [
+              280,
+              200
+            ],
+            "3": [
+              430,
+              330
+            ]
+          },
+          "ball": [
+            130,
+            330
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                130,
+                330
+              ],
+              "b": [
+                280,
+                200
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                280,
+                200
+              ],
+              "b": [
+                430,
+                330
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                130,
+                330
+              ],
+              "b": [
+                250,
+                380
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              260
+            ],
+            "A": [
+              280,
+              70
+            ]
+          },
+          "label": "Call the name, pass to the hands, follow your pass.",
+          "coach": "Head coach counts passes out loud and calls redos on a silent or bad pass. Assistant A runs the clock on 2-minute rounds and calls the best round."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Shell Drill: Stage 4",
+        "note": "Pack line, Stage 4, game speed. Ball, Gap, Help called out loud on every pass. Force middle. Drive middle, help stops it, kick out, helper closes out short and forces middle. All five box out. A baseline drive or a late rotation, the group runs a down and back. Stop plus a box out is a point for the defense.",
+        "visual": {
+          "pack": true,
+          "o": {
+            "1": [
+              280,
+              353
+            ],
+            "2": [
+              468,
+              231
+            ],
+            "3": [
+              92,
+              231
+            ],
+            "4": [
+              62,
+              66
+            ]
+          },
+          "d": {
+            "1": [
+              262,
+              300,
+              "BALL"
+            ],
+            "2": [
+              360,
+              175,
+              "HELP"
+            ],
+            "3": [
+              185,
+              190,
+              "HELP"
+            ],
+            "4": [
+              230,
+              110,
+              "HELP"
+            ]
+          },
+          "c": {
+            "B": [
+              498,
+              66
+            ]
+          },
+          "ball": [
+            280,
+            353
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                280,
+                353
+              ],
+              "b": [
+                290,
+                265
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                290,
+                265
+              ],
+              "b": [
+                468,
+                231
+              ]
+            },
+            {
+              "t": "closeout",
+              "a": [
+                360,
+                175
+              ],
+              "b": [
+                448,
+                215
+              ]
+            }
+          ],
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "label": "Drive, kick, the helper closes out short and forces middle.",
+          "coach": "Assistant B fills the right corner on offense. Assistant A plays a wing. Head coach above the top of the key: freeze and ask one guy his job, count baseline drives and late rotations."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Teach: Overload vs the 2-3",
+        "note": "Review from October. 3 minutes on the board, 7 on the floor. A zone guards space. Overload it: four on one side, one away. Spots: wing, corner, short corner, high post, and one at the slot on the weak side. Walk it first. Nobody moves. Ball goes wing, corner, short corner, high post, then skip to the weak side. Watch the zone slide. Freeze and ask: who is open right now, and why?",
+        "visual": {
+          "o": {
+            "1": [
+              170,
+              300
+            ],
+            "2": [
+              470,
+              230
+            ],
+            "3": [
+              490,
+              72
+            ],
+            "4": [
+              302,
+              222
+            ],
+            "5": [
+              365,
+              78
+            ]
+          },
+          "d": {
+            "1": [
+              228,
+              244
+            ],
+            "2": [
+              332,
+              244
+            ],
+            "3": [
+              162,
+              150
+            ],
+            "4": [
+              398,
+              150
+            ],
+            "5": [
+              280,
+              138
+            ]
+          },
+          "ball": [
+            470,
+            230
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                470,
+                230
+              ],
+              "b": [
+                490,
+                72
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                490,
+                72
+              ],
+              "b": [
+                365,
+                78
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                365,
+                78
+              ],
+              "b": [
+                302,
+                222
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                302,
+                222
+              ],
+              "b": [
+                170,
+                300
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              280,
+              385
+            ]
+          },
+          "label": "Four on one side, one away. Wing, corner, short corner, high post, skip.",
+          "coach": "Assistant A at the board for 3 minutes, then plays the back middle of the 2-3. Assistant B plays the back corner on the overload side and slides with every pass. Head coach at the top: freeze on each pass and ask who is open."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Split Stations: Overload Spots",
+        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: Split Station Shooting from the overload spots. Wing, corner, short corner, high post. Partner rebounds and passes. Catch it ready. New guys at the far basket: Catch and Shoot, Feet First. Jump stop on two feet, elbow and short corner, 10 makes each.",
+        "visual": {
+          "o": {
+            "1": [
+              470,
+              230
+            ],
+            "2": [
+              490,
+              72
+            ],
+            "3": [
+              365,
+              78
+            ],
+            "4": [
+              302,
+              222
+            ]
+          },
+          "ball": [
+            302,
+            222
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                302,
+                222
+              ],
+              "b": [
+                365,
+                78
+              ]
+            }
+          ],
+          "c": {
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              60,
+              360
+            ]
+          },
+          "label": "Returners: overload spots. New guys at the far basket: jump stop, elbow and short corner.",
+          "coach": "Assistant A with the Returners at the main basket: rebound, rotate spots, count makes. Assistant B with the New guys at the far basket: checks two-foot jump stops and counts to 10 makes. Head coach floats."
+        }
+      },
+      {
+        "mins": 14,
+        "title": "Install: Iowa vs the 2-3",
+        "note": "Today's install. Dummy first, then live against coaches in an honest 2-3. Start in the 1-2-2. 1 passes to the right wing. 5 sets a ball screen on the wing. 1 slides to the left wing, 3 drops to the left corner. The wing drives the middle of the zone, 5 rolls to the rim. Zone collapses: kick to 1, swing to 3 in the corner. Two on one on the weak side. Last 5 minutes live: Iowa basket is 2, corner 3 is 3, shooting before the zone moves is a turnover.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              318
+            ],
+            "2": [
+              470,
+              230
+            ],
+            "3": [
+              90,
+              230
+            ],
+            "4": [
+              360,
+              120
+            ],
+            "5": [
+              200,
+              120
+            ]
+          },
+          "d": {
+            "1": [
+              228,
+              244
+            ],
+            "2": [
+              332,
+              244
+            ],
+            "3": [
+              162,
+              150
+            ],
+            "4": [
+              398,
+              150
+            ],
+            "5": [
+              280,
+              138
+            ]
+          },
+          "ball": [
+            470,
+            230
+          ],
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                200,
+                120
+              ],
+              "b": [
+                440,
+                245
+              ]
+            },
+            {
+              "t": "dribble",
+              "a": [
+                470,
+                230
+              ],
+              "b": [
+                300,
+                192
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                280,
+                318
+              ],
+              "b": [
+                100,
+                240
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                90,
+                230
+              ],
+              "b": [
+                70,
+                80
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                300,
+                192
+              ],
+              "b": [
+                110,
+                245
+              ]
+            }
+          ],
+          "label": "Ball screen on the wing, drive the middle, kick and swing to the corner.",
+          "coach": "Assistants A and B play the back of the 2-3 and play it honest, so players read the help. Head coach at the top: call each step out loud, keep score in the live part, freeze when someone shoots before the zone moves."
+        }
+      },
+      {
+        "mins": 14,
+        "title": "Game 4v4 (or 5v5): Man and Zone",
+        "note": "Team 1 vs Team 2, full court, games to 7. 4v4 with eight, coaches fill in for 5v5. On defense, coach calls MAN or ZONE before each trip. Man is pack line: force middle. Zone is our 2-3. Against our zone, run the overload or Iowa. Option A, scored for today: an Iowa or overload basket is 3, a talked stop is 2, a turnover or a baseline drive costs 2. Option B, scrimmage graded on three things: overload spots filled before a shot, talk on every pass, under 3 turnovers a team. Winners run the Victory Lap.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              300
+            ],
+            "2": [
+              140,
+              230
+            ],
+            "3": [
+              420,
+              230
+            ],
+            "4": [
+              470,
+              90
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              265,
+              "BALL"
+            ],
+            "2": [
+              180,
+              200,
+              "GAP"
+            ],
+            "3": [
+              380,
+              200,
+              "GAP"
+            ],
+            "4": [
+              330,
+              120,
+              "HELP"
+            ]
+          },
+          "ball": [
+            280,
+            300
+          ],
+          "pack": true,
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "label": "Live game. Coach calls MAN or ZONE. Force middle, overload the zone, take care of the ball.",
+          "coach": "Head coach on the sideline: calls MAN or ZONE each trip, picks Option A or B, keeps score. Assistant A counts baseline drives and talked stops. Assistant B counts turnovers and overload or Iowa baskets. If we're 5v5, both assistants step in."
+        }
+      },
+      {
+        "mins": 7,
+        "title": "Pressure Free Throws",
+        "note": "Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "visual": {
+          "lane": true,
+          "o": {
+            "1": [
+              280,
+              230
+            ]
+          },
+          "ball": [
+            280,
+            230
+          ],
+          "c": {
+            "Head": [
+              400,
+              260
+            ]
+          },
+          "coach": "Head coach off the lane with the tally and today's counts from the assistants. Break the huddle. Assistants rebound and collect balls."
+        }
+      }
+    ],
+    "extras": [
+      {
+        "title": "Rim War",
+        "note": "1v1 from the block, winner stays, first to 3 runs the Victory Lap."
+      },
+      {
+        "title": "Hot Shot",
+        "note": "60 seconds, 5 spots worth 1 to 5."
+      }
+    ],
+    "announce": "Next practice: Tuesday Dec 1, 6:00 PM. Bring your legs, Tuesday is a conditioning day. Next game: Thursday Dec 10 vs Christ Prep. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
+    "updated": 1795913947873
   }
 ]
