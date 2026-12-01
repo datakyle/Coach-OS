@@ -14,6 +14,11 @@ The week-by-week plan now lives in [`curriculum.md`](curriculum.md).
 | Oct 11 | 2-3 zone offense: the three holes, High and Skip | |
 | Oct 13 | Overload, Iowa and Walker off the 1-2-2 | Plays B and C |
 
+## Our plays now (Coach, Nov 30)
+
+Line, Box, Square, Triangle, Action, Motion, KC. These are the live plays. Use
+only these when a plan reviews or runs "our plays".
+
 ## Plays the team has run (last season and this)
 
 High, Skip, Iowa, Walker, Play A (drive, collapse, kick), Horns (Basic,
