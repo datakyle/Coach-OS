@@ -9013,14 +9013,14 @@
   {
     "id": "2026-12-01",
     "date": "2026-12-01",
-    "start": "18:00",
-    "focus": "Conditioning Day: Install Walker, Pack Line and Press Break on Tired Legs",
-    "tagline": "Run it to the corner. Talk when you're tired. Take care of the ball.",
+    "start": "19:20",
+    "focus": "Play Review, Individual Work, Closeouts, Our Press and Calling Man or Zone",
+    "tagline": "Know every play. Work your piece. Talk on every switch.",
     "items": [
       {
         "mins": 5,
         "title": "Circle Up",
-        "note": "Conditioning day. Bring your legs. Quick check: what is the one number we fix this week? Today: Syracuse, then pack line on tired legs, and we add Walker next to Sunday's Iowa. Same look, different finish. Iowa, 5 rolls. Walker, 5 pops. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "note": "Today: every play we have, once each. Then everybody works on his own piece while five run plays. Then defense: closeouts, our press, and how we switch between man and zone. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Coaches tell each player his station.",
         "visual": {
           "circle": [
             280,
@@ -9034,13 +9034,13 @@
               300
             ]
           },
-          "coach": "Head coach in the middle: ask for the one number we fix this week, say it is a conditioning day, today's add is Walker. Assistants set cones for Syracuse."
+          "coach": "Head coach in the middle: today's list, then tells each player his station for the split. Assistants set out balls and two chairs at the far basket."
         }
       },
       {
         "mins": 10,
         "title": "Game Warmup",
-        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Get loose. Syracuse is next.",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Plays are next, so come out of it ready to run.",
         "visual": {
           "o": {
             "1": [
@@ -9113,215 +9113,13 @@
             ]
           },
           "label": "Dynamic warmup, baseline to half court and back. Captains call every move.",
-          "coach": "Captains run it. Head coach on the sideline watching energy and the clock. Assistants set cones for Syracuse."
+          "coach": "Captains run it. Head coach on the sideline watching energy and the clock. Assistants set up the far basket for the split."
         }
       },
       {
         "mins": 15,
-        "title": "Syracuse: Sets 1 and 2",
-        "note": "Conditioning day. Sets 1 and 2. FL, HC, BL with SH for shuffle and BP for backpedal. Team 1 vs Team 2 for points. Partner rule: you are not done until your partner is done. The group calls the variation out loud before every rep. Losing team claps the winners in.",
-        "visual": {
-          "o": {
-            "1": [
-              110,
-              60
-            ],
-            "2": [
-              220,
-              60
-            ],
-            "3": [
-              340,
-              60
-            ],
-            "4": [
-              450,
-              60
-            ]
-          },
-          "cones": [
-            [
-              30,
-              230
-            ],
-            [
-              530,
-              230
-            ]
-          ],
-          "lines": [
-            {
-              "t": "cut",
-              "a": [
-                110,
-                80
-              ],
-              "b": [
-                110,
-                230
-              ]
-            },
-            {
-              "t": "slide",
-              "a": [
-                220,
-                80
-              ],
-              "b": [
-                220,
-                385
-              ]
-            },
-            {
-              "t": "cut",
-              "a": [
-                340,
-                80
-              ],
-              "b": [
-                340,
-                385
-              ]
-            },
-            {
-              "t": "slide",
-              "a": [
-                450,
-                385
-              ],
-              "b": [
-                450,
-                80
-              ]
-            }
-          ],
-          "c": {
-            "Head": [
-              515,
-              330
-            ],
-            "A": [
-              45,
-              330
-            ]
-          },
-          "label": "Baseline to free throw line, half court and back. Sprint, shuffle, backpedal.",
-          "coach": "Head coach calls the set and keeps the team score. Assistant A on the far sideline checks the partner rule and that every foot touches the line. Assistant B grabs balls and sets up the shell."
-        }
-      },
-      {
-        "mins": 12,
-        "title": "Shell Drill: Stage 4 on Tired Legs",
-        "note": "Pack line, Stage 4, right after Syracuse. Tired is the point. Games are won in the fourth quarter. Ball, Gap, Help called out loud on every pass. Force middle. Drive middle, help stops it, kick out, helper closes out short and forces middle. All five box out. A baseline drive or a late rotation, the group runs a down and back. Stop plus a box out is a point for the defense. Silent defense is a redo.",
-        "visual": {
-          "pack": true,
-          "o": {
-            "1": [
-              280,
-              353
-            ],
-            "2": [
-              468,
-              231
-            ],
-            "3": [
-              92,
-              231
-            ],
-            "4": [
-              62,
-              66
-            ]
-          },
-          "d": {
-            "1": [
-              262,
-              300,
-              "BALL"
-            ],
-            "2": [
-              360,
-              175,
-              "HELP"
-            ],
-            "3": [
-              185,
-              190,
-              "HELP"
-            ],
-            "4": [
-              230,
-              110,
-              "HELP"
-            ]
-          },
-          "c": {
-            "B": [
-              498,
-              66
-            ],
-            "A": [
-              468,
-              280
-            ]
-          },
-          "ball": [
-            280,
-            353
-          ],
-          "lines": [
-            {
-              "t": "dribble",
-              "a": [
-                280,
-                353
-              ],
-              "b": [
-                290,
-                265
-              ]
-            },
-            {
-              "t": "pass",
-              "a": [
-                290,
-                265
-              ],
-              "b": [
-                468,
-                231
-              ]
-            },
-            {
-              "t": "closeout",
-              "a": [
-                360,
-                175
-              ],
-              "b": [
-                448,
-                215
-              ]
-            }
-          ],
-          "nobase": [
-            [
-              470,
-              150
-            ],
-            [
-              505,
-              160
-            ]
-          ],
-          "label": "Drive, kick, the helper closes out short and forces middle.",
-          "coach": "Assistant B fills the right corner on offense. Assistant A plays a wing. Head coach above the top of the key: freeze and ask one guy his job, count baseline drives, late rotations and silent possessions."
-        }
-      },
-      {
-        "mins": 12,
-        "title": "Install: Walker vs the 2-3",
-        "note": "Today's install. 3 minutes on the board, then dummy, then live against coaches in an honest 2-3. Same start as Iowa: the 1-2-2. 1 passes to the right wing and cuts to the right corner. 5 sets a ball screen on the wing. 4 slides to the left block. The wing drives the middle of the zone. 5 pops back out to the wing, he does not roll. The zone chases the drive: pass to 5, 5 swings to 1 in the corner. Two on one behind the screen. Freeze and ask: Iowa or Walker, does 5 roll or pop? Last 4 minutes live, I call Iowa or Walker: called play basket is 2, corner 3 is 3, shooting before the zone moves is a turnover.",
+        "title": "Play Review: Every Play Once",
+        "note": "Quick review. Every play we have run, one time each, walk then half speed: Overload, Iowa, Walker, High, Skip, Play A, Action, Motion into KC. If there is time, Box Man, Square and Box Zone under our basket. I call the play, everyone says his spot, then run it to the end. No stopping to fix it. We fix it later.",
         "visual": {
           "o": {
             "1": [
@@ -9368,6 +9166,161 @@
             ]
           },
           "ball": [
+            280,
+            318
+          ],
+          "label": "I call it, you say your spot, run it once to the end. Next play.",
+          "coach": "Head coach at the top calls each play and keeps the pace, about a minute and a half each. Assistants A and B play the back of the 2-3 for the zone plays and guard the gaps for the man plays."
+        }
+      },
+      {
+        "mins": 20,
+        "title": "Split: Five Run Plays / Everyone Else on His Own Work",
+        "note": "Five run plays at the main basket. Everyone else goes to the far basket and works on his own piece. Rotate every 5 minutes, four rounds. Every player gets at least one round of his work. Station 1, finishers: catch it and put it back up, then free throws, then elbow jumpers. Station 2, ball handlers: dribble, look up, scan, make the pass. Then catch and shoot. One also drives and kicks, one brings it up against pressure. Station 3, shooter: spot up 3s, then dribble drive layups. Work at game speed. Count your makes.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              318
+            ],
+            "2": [
+              470,
+              230
+            ],
+            "3": [
+              90,
+              230
+            ],
+            "4": [
+              360,
+              120
+            ],
+            "5": [
+              200,
+              120
+            ]
+          },
+          "ball": [
+            280,
+            318
+          ],
+          "cones": [
+            [
+              220,
+              230
+            ],
+            [
+              340,
+              230
+            ],
+            [
+              490,
+              72
+            ],
+            [
+              70,
+              72
+            ]
+          ],
+          "c": {
+            "Head": [
+              280,
+              385
+            ],
+            "A": [
+              60,
+              360
+            ],
+            "B": [
+              500,
+              360
+            ]
+          },
+          "label": "Main basket: five run plays. Far basket: finishers, ball handlers, shooter. Cones mark the elbow and corner spots. Rotate every 5 minutes.",
+          "coach": "Head coach runs the five at the main basket and calls the plays. Assistant A at the far basket with the finishers: feeds the putbacks, counts free throws and elbow makes. Assistant B at the far basket with the ball handlers and the shooter: pressures the dribbler, then closes out on the catch and shoot. Assistant A blows the horn every 5 minutes to rotate."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Plays Again: Full Speed",
+        "note": "All together, five on five, coaches fill in. Run the plays again, this time at full speed against live defense. I call it, you run it to the end. Freeze and ask: who is open and why? A play run to the end is a point. A turnover or a play we quit on costs a point.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              318
+            ],
+            "2": [
+              470,
+              230
+            ],
+            "3": [
+              90,
+              230
+            ],
+            "4": [
+              360,
+              120
+            ],
+            "5": [
+              200,
+              120
+            ]
+          },
+          "d": {
+            "1": [
+              228,
+              244
+            ],
+            "2": [
+              332,
+              244
+            ],
+            "3": [
+              162,
+              150
+            ],
+            "4": [
+              398,
+              150
+            ],
+            "5": [
+              280,
+              138
+            ]
+          },
+          "ball": [
+            280,
+            318
+          ],
+          "label": "Full speed. I call it, you run it to the end.",
+          "coach": "Head coach at the top calls the play and freezes to ask who is open. Assistants A and B play defense live and fill in for five on five."
+        }
+      },
+      {
+        "mins": 8,
+        "title": "Defensive Closeouts",
+        "note": "Vegas Closeouts. Start in help. Ball goes to the wing. Sprint the first two-thirds, then short chop steps. Get low, two hands up. Push him middle, into help. Never give up baseline. Shooter: close and hands up. Driver: stay in front, force middle. Last 4 minutes live, games to 3.",
+        "visual": {
+          "pack": true,
+          "o": {
+            "1": [
+              280,
+              318
+            ],
+            "2": [
+              470,
+              230
+            ]
+          },
+          "d": {
+            "2": [
+              350,
+              180,
+              "HELP"
+            ]
+          },
+          "ball": [
             470,
             230
           ],
@@ -9384,255 +9337,17 @@
               ]
             },
             {
-              "t": "cut",
+              "t": "closeout",
               "a": [
-                280,
-                318
+                350,
+                180
               ],
               "b": [
-                490,
-                85
-              ]
-            },
-            {
-              "t": "cut",
-              "a": [
-                200,
-                120
-              ],
-              "b": [
-                440,
-                248
-              ]
-            },
-            {
-              "t": "dribble",
-              "a": [
-                470,
-                230
-              ],
-              "b": [
-                300,
-                240
-              ]
-            },
-            {
-              "t": "cut",
-              "a": [
-                360,
-                120
-              ],
-              "b": [
-                215,
-                116
-              ]
-            },
-            {
-              "t": "pass",
-              "a": [
-                455,
-                214
-              ],
-              "b": [
-                490,
-                85
+                445,
+                220
               ]
             }
           ],
-          "c": {
-            "Head": [
-              280,
-              385
-            ]
-          },
-          "label": "1 passes and cuts to the corner. Ball screen, drive the middle, 5 pops. 5 swings to 1 in the corner.",
-          "coach": "Assistant A at the board for 3 minutes, then Assistants A and B play the back of the 2-3 honest so players read the help. Head coach at the top: call each step out loud, freeze and ask roll or pop, keep score in the live part."
-        }
-      },
-      {
-        "mins": 10,
-        "title": "Split Stations: Walker Spots / Catch, Rip and Go",
-        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: Split Station Shooting from the Walker and Iowa spots. Wing, corner, short corner. Partner passes, catch it ready, shoot on the catch. New guys at the far basket: Catch, Rip and Go. Jump stop, rip low, one hard dribble to a layup. Last 4 minutes add a closeout: runs at you, drive. Sits, shoot.",
-        "visual": {
-          "o": {
-            "1": [
-              490,
-              85
-            ],
-            "2": [
-              462,
-              214
-            ],
-            "3": [
-              400,
-              72
-            ]
-          },
-          "ball": [
-            462,
-            214
-          ],
-          "lines": [
-            {
-              "t": "pass",
-              "a": [
-                462,
-                214
-              ],
-              "b": [
-                490,
-                85
-              ]
-            }
-          ],
-          "c": {
-            "A": [
-              515,
-              330
-            ],
-            "B": [
-              60,
-              360
-            ]
-          },
-          "label": "Returners: wing, corner, short corner. New guys at the far basket: rip low, one dribble, layup.",
-          "coach": "Assistant A with the Returners at the main basket: rebound, rotate spots, count makes. Assistant B with the New guys at the far basket: checks the jump stop and the rip low, closes out the last 4 minutes. Head coach floats."
-        }
-      },
-      {
-        "mins": 8,
-        "title": "Press Break on Tired Legs",
-        "note": "Same answer every time, even tired. 1 and 4 bring it up. 3 takes it out fast, then fills his corner. 2 flashes to the middle at half court. 5 runs long up the sideline. Never dribble into the corner. Trapped? Chin it, pivot, fake high, pass low. Past half in under 8 seconds. A turnover, the group runs a down and back.",
-        "visual": {
-          "o": {
-            "3": [
-              280,
-              46
-            ],
-            "1": [
-              160,
-              230
-            ],
-            "4": [
-              400,
-              230
-            ],
-            "2": [
-              280,
-              320
-            ],
-            "5": [
-              470,
-              330
-            ]
-          },
-          "ball": [
-            296,
-            36
-          ],
-          "lines": [
-            {
-              "t": "pass",
-              "a": [
-                280,
-                36
-              ],
-              "b": [
-                160,
-                230
-              ]
-            },
-            {
-              "t": "cut",
-              "a": [
-                280,
-                320
-              ],
-              "b": [
-                280,
-                260
-              ]
-            },
-            {
-              "t": "cut",
-              "a": [
-                470,
-                330
-              ],
-              "b": [
-                470,
-                395
-              ]
-            }
-          ],
-          "c": {
-            "A": [
-              200,
-              200
-            ],
-            "B": [
-              345,
-              200
-            ],
-            "Head": [
-              515,
-              260
-            ]
-          },
-          "label": "Our baseline is at the top. 1 and 4 bring it up every time. Past half in 8 seconds.",
-          "coach": "Assistants A and B press at full speed and trap the first pass, hands up, no fouls. Head coach on the sideline counts the 8 seconds out loud and freezes if anyone but 1 or 4 brings it up."
-        }
-      },
-      {
-        "mins": 13,
-        "title": "Game 4v4 (or 5v5): Man and Zone",
-        "note": "Team 1 vs Team 2, full court, games to 7. 4v4 with eight, coaches fill in for 5v5. On defense, coach calls MAN or ZONE before each trip. Man is pack line: force middle. Zone is our 2-3. Against our zone, run Iowa or Walker. Option A, scored for today: an Iowa or Walker basket is 3, a talked stop is 2, a turnover or a baseline drive costs 2. Option B, scrimmage graded on three things: Iowa and Walker run to the end, talk on every pass, under 3 turnovers a team. Winners run the Victory Lap.",
-        "visual": {
-          "o": {
-            "1": [
-              280,
-              300
-            ],
-            "2": [
-              140,
-              230
-            ],
-            "3": [
-              420,
-              230
-            ],
-            "4": [
-              470,
-              90
-            ]
-          },
-          "d": {
-            "1": [
-              280,
-              265,
-              "BALL"
-            ],
-            "2": [
-              180,
-              200,
-              "GAP"
-            ],
-            "3": [
-              380,
-              200,
-              "GAP"
-            ],
-            "4": [
-              330,
-              120,
-              "HELP"
-            ]
-          },
-          "ball": [
-            280,
-            300
-          ],
-          "pack": true,
           "nobase": [
             [
               470,
@@ -9643,8 +9358,210 @@
               160
             ]
           ],
-          "label": "Live game. Coach calls MAN or ZONE. Force middle, run Iowa or Walker, take care of the ball.",
-          "coach": "Head coach on the sideline: calls MAN or ZONE each trip, picks Option A or B, keeps score. Assistant A counts baseline drives and talked stops. Assistant B counts turnovers and Iowa or Walker baskets. If we're 5v5, both assistants step in."
+          "c": {
+            "Head": [
+              280,
+              385
+            ],
+            "A": [
+              515,
+              330
+            ]
+          },
+          "label": "Sprint, then chop. Hands up. Force middle, never baseline.",
+          "coach": "Head coach at the top passes to the wing and watches the chop steps. Assistant A plays the wing: shoots on a short closeout, drives baseline on a bad one. Assistant B runs a second line on the other wing."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Our Press: 2-2-1",
+        "note": "Review. After a make, we get into the 2-2-1. Front two at their free throw line. Let the inbound in, then turn the ball to the sideline. Wings near half court, one each side. Safety back in our paint. Nobody gets a layup. Ball up the sideline: the front man and the wing on that side trap at half court. Hands up, no reaching, no fouls. The other front man takes away the middle. Once they cross half court, sprint back to our defense. Walk it once, then full speed against coaches.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              80
+            ],
+            "2": [
+              160,
+              210
+            ],
+            "3": [
+              465,
+              305
+            ],
+            "4": [
+              285,
+              330
+            ],
+            "5": [
+              120,
+              385
+            ]
+          },
+          "d": {
+            "F1": [
+              300,
+              265,
+              "MIDDLE"
+            ],
+            "F2": [
+              438,
+              282,
+              "TRAP"
+            ],
+            "W1": [
+              180,
+              375,
+              "WING"
+            ],
+            "W2": [
+              484,
+              342,
+              "TRAP"
+            ],
+            "S": [
+              330,
+              372,
+              "SAFETY"
+            ]
+          },
+          "ball": [
+            465,
+            305
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                400,
+                170
+              ],
+              "b": [
+                465,
+                295
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                340,
+                230
+              ],
+              "b": [
+                438,
+                282
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                440,
+                370
+              ],
+              "b": [
+                484,
+                342
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                220,
+                230
+              ],
+              "b": [
+                300,
+                265
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                120,
+                370
+              ],
+              "b": [
+                180,
+                375
+              ]
+            }
+          ],
+          "cones": [
+            [
+              220,
+              230
+            ],
+            [
+              340,
+              230
+            ],
+            [
+              120,
+              370
+            ],
+            [
+              440,
+              370
+            ]
+          ],
+          "label": "Their baseline is at the top. Cones are our starting spots. Ball up the sideline: trap at half court, take away the middle.",
+          "coach": "Assistant A inbounds, Assistant B dribbles up the sideline so the trap has a target, first at half speed, then full. Head coach at half court: freeze on the trap and ask the front man away from the ball where his man is."
+        }
+      },
+      {
+        "mins": 7,
+        "title": "Switching Man and Zone: How We Talk",
+        "note": "We change defenses during the game. Everybody has to know it at the same time. I call it from the bench: MAN or ZONE. The first guy who hears it yells it. Everyone repeats it out loud and points. Man is pack line: Ball, Gap, Help, force middle. Zone is our 2-3. Run it 5 on 5. I call a switch on a dead ball and during a possession. Five guys in the right defense in 3 seconds is a point. One guy in the wrong defense, the group runs a down and back.",
+        "visual": {
+          "d": {
+            "1": [
+              228,
+              244
+            ],
+            "2": [
+              332,
+              244
+            ],
+            "3": [
+              162,
+              150
+            ],
+            "4": [
+              398,
+              150
+            ],
+            "5": [
+              280,
+              138
+            ]
+          },
+          "o": {
+            "1": [
+              280,
+              345
+            ],
+            "2": [
+              130,
+              275
+            ],
+            "3": [
+              430,
+              275
+            ]
+          },
+          "ball": [
+            280,
+            345
+          ],
+          "c": {
+            "Head": [
+              515,
+              260
+            ]
+          },
+          "label": "Call it, repeat it, point. All five in the right defense in 3 seconds.",
+          "coach": "Head coach on the sideline calls MAN or ZONE and counts 3 seconds. Assistants A and B play offense and move the ball so the defense has to talk while it switches."
         }
       },
       {
@@ -9684,6 +9601,6 @@
       }
     ],
     "announce": "Next practice: Thursday Dec 3, 6:00 PM. Our hardest, most game-like day of the week. Next game: Thursday Dec 10 vs Christ Prep. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
-    "updated": 1796086761173
+    "updated": 1796093074572
   }
 ]
