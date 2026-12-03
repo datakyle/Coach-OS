@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <!-- ?v= makes phones fetch fresh files after an update. Bump it (today's
      date) on every change to css/ or js/, or devices can mix old and new files. -->
-<link rel="stylesheet" href="css/app.css?v=20261104">
+<link rel="stylesheet" href="css/app.css?v=20261202">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 </head>
 <body>
@@ -39,6 +39,10 @@
     <button class="nav" data-page="library">
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.5" y="3" width="13.5" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="7.5" width="14.5" height="13" rx="2.2" fill="currentColor"/><path d="M8.6 10.9v6.2l5-3.1z" fill="var(--hole)"/></svg></span>
       <span class="lbl">Play Library</span><span class="lbl short">Plays</span>
+    </button>
+    <button class="nav" data-page="subs">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14M14 4l4 4-4 4"/><path d="M20 16H6M10 12l-4 4 4 4"/></svg></span>
+      <span class="lbl">Sub Packages</span><span class="lbl short">Subs</span>
     </button>
     <button class="nav" data-page="learn">
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6.2 12 2.5l9.5 3.7L12 9.9z" fill="currentColor"/><path d="M6 8.3v5.1c0 1.7 2.7 3.4 6 3.4s6-1.7 6-3.4V8.3l-6 2.4z" fill="currentColor"/><path d="M20.3 7v6.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/><circle cx="20.3" cy="15.4" r="1.6" fill="currentColor"/><path d="M8.4 20.6h7.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
@@ -284,6 +288,19 @@
   </div>
 </section>
 
+<!-- ============ SUB PACKAGES ============
+     Board is open. Edit needs the Coach OS password. Logic in js/subs.js. -->
+<section class="page" id="page-subs" hidden>
+  <header class="pagehead">
+    <h1>Sub Packages</h1>
+    <div class="seg" id="subsSeg" role="group" aria-label="Mode">
+      <button data-sv="board">Board</button>
+      <button data-sv="edit">Edit</button>
+    </div>
+  </header>
+  <div id="subsBody"></div>
+</section>
+
 <!-- ============ PLAYER COURSE ============
      Lessons live in js/course-data.js. -->
 <section class="page" id="page-learn" hidden>
@@ -329,16 +346,17 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="js/firebase-config.js?v=20261104"></script>
-<script src="js/store.js?v=20261104"></script>
-<script src="js/cloud.js?v=20261104"></script>
-<script src="js/sync.js?v=20261104"></script>
-<script src="js/court.js?v=20261104"></script>
-<script src="js/creator.js?v=20261104"></script>
-<script src="js/library.js?v=20261104"></script>
-<script src="js/practice.js?v=20261104"></script>
-<script src="js/course-data.js?v=20261104"></script>
-<script src="js/course.js?v=20261104"></script>
-<script src="js/app.js?v=20261104"></script>
+<script src="js/firebase-config.js?v=20261202"></script>
+<script src="js/store.js?v=20261202"></script>
+<script src="js/cloud.js?v=20261202"></script>
+<script src="js/sync.js?v=20261202"></script>
+<script src="js/court.js?v=20261202"></script>
+<script src="js/creator.js?v=20261202"></script>
+<script src="js/library.js?v=20261202"></script>
+<script src="js/practice.js?v=20261202"></script>
+<script src="js/course-data.js?v=20261202"></script>
+<script src="js/course.js?v=20261202"></script>
+<script src="js/subs.js?v=20261202"></script>
+<script src="js/app.js?v=20261202"></script>
 </body>
 </html>
