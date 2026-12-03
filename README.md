@@ -84,9 +84,12 @@ you sign in, Edit shows a lock and nothing can be changed.
 - Add, duplicate, reorder or delete packages.
 - **Backup** copies everything out as text, or pastes it back in.
 
-The lock is a speed bump for a shared iPad, not real security. Roster names and
-lineups stay in this browser only (`cc.subs.v1`) and are never written to the
-repo, which is public. The starting roster is Player 1 to Player 8.
+The lock is a speed bump for a shared iPad, not real security. Signed in, your
+roster and lineups sync to your account, so your phone and iPad show the same
+setup. If both changed, the one saved last wins. Signed out, they stay in this
+browser (`cc.subs.v1`) and sync the next time you sign in. Picking a package on
+the Board is per device and never counts as a change. Names are never written
+to the repo, which is public. The starting roster is Player 1 to Player 8.
 
 ## Player Course
 
@@ -117,14 +120,14 @@ Every device keeps its own copy in the browser (`localStorage`), so the app
 opens instantly and works offline. Signed in, `js/sync.js` keeps that copy in
 step with your Firebase account:
 
-- **Plays** and **practice history** sync on sign in, after every save, when
+- **Plays**, **practice history** and **Sub Packages** sync on sign in, after every save, when
   you come back to the app, and every two minutes while it is open.
 - If the same play changed on two devices, the one saved last wins.
 - A delete on one device removes it from the account and every other device,
   including deletes made while offline.
 - The Play Library and History panel each show when they last synced.
 
-Player Course progress, Sub Packages and display settings stay on each device.
+Player Course progress and display settings stay on each device.
 
 `data/plans.json` and `data/plays.json` are the shared copies in this repo.
 Anything in them that your browser has not seen is merged in on load, and local
