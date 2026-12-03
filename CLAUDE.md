@@ -33,7 +33,7 @@ English. Hosted on GitHub Pages from `main`.
 | Practice Plan | `js/practice.js` |
 | Play Creator | `js/creator.js` |
 | Play Library | `js/library.js` |
-| Sub Packages | `js/subs.js` (Board open, Edit locked behind `Cloud.isCoach()`; data in `cc.subs.v1`, device only, never put player names in the repo) |
+| Sub Packages | `js/subs.js` (Board open, Edit locked behind `Cloud.isCoach()`; data in `cc.subs.v1`, synced as one `subs` record through `Sync.engine`; never put player names in the repo) |
 | Player Course | `js/course.js` (UI), `js/course-data.js` (content) |
 
 Navigation and boot are in `js/app.js` (`PAGES` list). A new page needs a nav

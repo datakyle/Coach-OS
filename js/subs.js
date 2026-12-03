@@ -1,12 +1,15 @@
 /* Sub Packages. Named five-man groups for game situations (under 2 minutes,
    free throws, rebounds, press break, a stop). Board is open to anyone on the
    device. Edit needs the Coach OS password (the same sign-in as the sidebar).
-   Roster names and lineups live only in this browser (key cc.subs.v1). They are
-   never written to the repo, because the repo is public. */
+   Roster names and lineups live in this browser (key cc.subs.v1). Signed in,
+   they also sync to the account as one record in the "subs" collection, the
+   same way plays and practices do. They are never written to the repo, because
+   the repo is public. The selected package stays per device (cc.subs.active.v1)
+   so a tap on the Board never counts as an edit. */
 window.Subs = (function () {
   "use strict";
 
-  var KEY = "cc.subs.v1";
+  var KEY = "cc.subs.v1", ACT = "cc.subs.active.v1";
   var POS = ["PG", "SG", "SF", "PF", "C", "G", "F", "Flex"];
   var $ = function (id) { return document.getElementById(id); };
 
@@ -29,7 +32,6 @@ window.Subs = (function () {
     }
     return {
       roster: roster,
-      activeId: null,
       packages: [
         pk("Under 2 Min", "Close game, last 2 minutes",
           "Best decision makers and free throw shooters. Protect the ball, use the clock, make them foul us, and convert at the line.",
@@ -55,10 +57,10 @@ window.Subs = (function () {
     return !!o && Array.isArray(o.roster) && Array.isArray(o.packages) &&
       o.packages.every(function (p) { return p && Array.isArray(p.slots); });
   }
-  function fix(o) {
-    var ok = o.packages.some(function (p) { return p.id === o.activeId; });
-    if (!ok) o.activeId = o.packages.length ? o.packages[0].id : null;
-    return o;
+  function fix(o) { return o; }
+  function ensureActive() {
+    var ok = S.packages.some(function (p) { return p.id === active; });
+    if (!ok) active = S.packages.length ? S.packages[0].id : null;
   }
   function load() {
     try {
@@ -68,8 +70,14 @@ window.Subs = (function () {
     return fix(defaults());
   }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  /* An edit: stamp it so sync knows which device saved last, then sync. */
+  function touch() {
+    S.updated = Date.now();
+    save();
+    if (engine && !engine.writing && window.Sync) window.Sync.soon();
+  }
 
-  var S = null, view = "board", openIds = {}, armed = null, armT = null, root = null;
+  var S = null, active = null, engine = null, view = "board", openIds = {}, armed = null, armT = null, root = null;
 
   function unlocked() { return !!(window.Cloud && window.Cloud.isCoach()); }
   function player(pid) {
@@ -88,15 +96,15 @@ window.Subs = (function () {
 
   /* ---------- board ---------- */
   function board() {
-    var active = pkg(S.activeId);
+    var cur = pkg(active);
     var chips = S.packages.map(function (p) {
-      return '<button class="sbchip' + (p.id === S.activeId ? " on" : "") + '" data-a="pick" data-id="' + p.id + '">' +
+      return '<button class="sbchip' + (p.id === active ? " on" : "") + '" data-a="pick" data-id="' + p.id + '">' +
         "<b>" + esc(p.name) + "</b><span>" + esc(p.when) + "</span></button>";
     }).join("");
     var out = '<div class="sbchips">' + chips + "</div>";
-    if (!active) return out + '<div class="panel"><p class="note">No packages yet. Open Edit to add one.</p></div>';
-    var dups = dupIds(active), used = {};
-    var slots = active.slots.map(function (s) {
+    if (!cur) return out + '<div class="panel"><p class="note">No packages yet. Open Edit to add one.</p></div>';
+    var dups = dupIds(cur), used = {};
+    var slots = cur.slots.map(function (s) {
       var pl = player(s.pid);
       if (s.pid) used[s.pid] = true;
       return '<div class="sbslot' + (pl ? "" : " empty") + (pl && dups[s.pid] ? " dup" : "") + '">' +
@@ -107,9 +115,9 @@ window.Subs = (function () {
     var bench = S.roster.filter(function (p) { return !used[p.id]; }).map(function (p) {
       return "<span>" + esc(p.name) + "</span>";
     }).join("");
-    return out + '<div class="panel sbmain"><div class="sbtitle"><h2>' + esc(active.name) + "</h2>" +
-      '<div class="sbwhen">' + esc(active.when) + "</div></div>" +
-      (active.definition ? '<p class="sbdef">' + esc(active.definition) + "</p>" : "") +
+    return out + '<div class="panel sbmain"><div class="sbtitle"><h2>' + esc(cur.name) + "</h2>" +
+      '<div class="sbwhen">' + esc(cur.when) + "</div></div>" +
+      (cur.definition ? '<p class="sbdef">' + esc(cur.definition) + "</p>" : "") +
       "<h3>On the floor</h3>" + slots +
       (Object.keys(dups).length ? '<p class="sbwarn">A player is listed twice here. Fix it in Edit.</p>' : "") +
       "<h3>Bench</h3>" + '<div class="sbbench">' + (bench || "<span>Nobody</span>") + "</div></div>";
@@ -202,32 +210,32 @@ window.Subs = (function () {
     var b = e.target.closest ? e.target.closest("[data-a]") : null;
     if (!b || b.disabled) return;
     var a = b.getAttribute("data-a"), id = b.getAttribute("data-id");
-    if (a === "pick") { S.activeId = id; save(); render(); return; }
+    if (a === "pick") { active = id; try { localStorage.setItem(ACT, id); } catch (err) {} render(); return; }
     if (a === "unlock") { if (window.CC) window.CC.signIn(); return; }
     if (!unlocked()) { render(); return; }   /* every change below needs the password */
 
-    if (a === "addplayer") { S.roster.push({ id: uid(), name: "Player " + (S.roster.length + 1) }); save(); render(); return; }
+    if (a === "addplayer") { S.roster.push({ id: uid(), name: "Player " + (S.roster.length + 1) }); touch(); render(); return; }
     if (a === "delplayer") {
       if (S.roster.length <= 5) { toast("Keep at least 5 players."); return; }
       S.roster = S.roster.filter(function (p) { return p.id !== id; });
       S.packages.forEach(function (p) { p.slots.forEach(function (s) { if (s.pid === id) s.pid = ""; }); });
-      save(); render(); return;
+      touch(); render(); return;
     }
     if (a === "addpkg") {
       var n = { id: uid(), name: "New Package", when: "Situation", definition: "", slots: blankSlots() };
-      S.packages.push(n); openIds[n.id] = true; if (!S.activeId) S.activeId = n.id; save(); render(); return;
+      S.packages.push(n); openIds[n.id] = true; ensureActive(); touch(); render(); return;
     }
     if (a === "dup") {
       var src = pkg(id), copy = JSON.parse(JSON.stringify(src));
       copy.id = uid(); copy.name = src.name + " copy";
-      S.packages.splice(S.packages.indexOf(src) + 1, 0, copy); openIds[copy.id] = true; save(); render(); return;
+      S.packages.splice(S.packages.indexOf(src) + 1, 0, copy); openIds[copy.id] = true; touch(); render(); return;
     }
     if (a === "delpkg") {
       if (armed !== "del" + id) { arm("del" + id); return; }
-      disarm(); S.packages = S.packages.filter(function (p) { return p.id !== id; }); fix(S); save(); render(); return;
+      disarm(); S.packages = S.packages.filter(function (p) { return p.id !== id; }); ensureActive(); touch(); render(); return;
     }
-    if (a === "up") { move(id, -1); save(); render(); return; }
-    if (a === "down") { move(id, 1); save(); render(); return; }
+    if (a === "up") { move(id, -1); touch(); render(); return; }
+    if (a === "down") { move(id, 1); touch(); render(); return; }
     if (a === "export") {
       var box = $("sbio"); box.value = JSON.stringify(S, null, 2); box.focus(); box.select();
       try { navigator.clipboard.writeText(box.value).then(function () { toast("Copied."); }, function () { toast("Select the text and copy it."); }); }
@@ -238,13 +246,13 @@ window.Subs = (function () {
       try {
         var o = JSON.parse($("sbio").value);
         if (!valid(o)) throw new Error("bad");
-        S = fix(o); save(); render(); toast("Loaded.");
+        S = fix(o); ensureActive(); touch(); render(); toast("Loaded.");
       } catch (err) { toast("That data did not load."); }
       return;
     }
     if (a === "reset") {
       if (armed !== "reset") { arm("reset"); return; }
-      disarm(); S = fix(defaults()); openIds = {}; save(); render(); toast("Back to presets."); return;
+      disarm(); S = fix(defaults()); openIds = {}; ensureActive(); touch(); render(); toast("Back to presets."); return;
     }
   }
 
@@ -264,7 +272,7 @@ window.Subs = (function () {
       else if (f === "pdef") p.definition = t.value;
       else if (f === "srole") p.slots[+t.getAttribute("data-i")].role = t.value;
     }
-    save();
+    touch();
   }
 
   function onChange(e) {
@@ -273,7 +281,7 @@ window.Subs = (function () {
     var p = pkg(t.getAttribute("data-id")); if (!p) return;
     var s = p.slots[+t.getAttribute("data-i")];
     if (f === "spos") s.pos = t.value; else s.pid = t.value;
-    save(); render();
+    touch(); render();
   }
 
   function onToggle(e) {
@@ -283,9 +291,31 @@ window.Subs = (function () {
     }
   }
 
+  function syncLine() {
+    var el = $("subsSync");
+    if (el && engine) el.textContent = window.Sync.describe(engine);
+  }
+
   function init() {
     S = load();
+    try { active = localStorage.getItem(ACT); } catch (e) { active = null; }
+    ensureActive();
     root = $("page-subs");
+    /* One record holds the whole setup. A device that never edited has no
+       `updated`, so the account's copy always wins over untouched presets. */
+    engine = window.Sync.engine({
+      coll: "subs",
+      key: function () { return "lineups"; },
+      name: function () { return "Sub packages"; },
+      read: function () { return [S]; },
+      write: function (arr) {
+        if (!arr || !arr[0] || !valid(arr[0])) return;
+        S = fix(arr[0]); save(); ensureActive();
+        var f = document.activeElement;
+        if (!(f && root.contains(f) && /^(INPUT|TEXTAREA|SELECT)$/.test(f.tagName))) render();
+      }
+    });
+    window.Sync.onChange(syncLine);
     root.addEventListener("click", onClick);
     root.addEventListener("input", onInput);
     root.addEventListener("change", onChange);
@@ -295,10 +325,11 @@ window.Subs = (function () {
       segs[i].onclick = function () { view = this.getAttribute("data-sv"); disarm(); render(); window.scrollTo(0, 0); };
     }
     render();
+    syncLine();
   }
 
   /* Called when team sign-in changes, so Edit locks or unlocks right away. */
-  function refresh() { if (root) render(); }
+  function refresh() { if (root) { render(); syncLine(); } }
 
   return { init: init, refresh: refresh };
 })();

@@ -33,6 +33,12 @@ service cloud.firestore {
       allow create, update: if isCoach() && validRecord();
       allow delete: if isCoach();
     }
+    // Sub Packages: one record with the roster and lineups.
+    match /subs/{id} {
+      allow read: if isCoach();
+      allow create, update: if isCoach() && validRecord();
+      allow delete: if isCoach();
+    }
     match /practices/{day} {
       allow read: if isCoach();
       allow create, update: if isCoach() && validRecord();
