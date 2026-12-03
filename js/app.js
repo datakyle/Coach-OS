@@ -15,7 +15,7 @@ window.CC = (function () {
   }
 
   /* ---------- pages ---------- */
-  var PAGES = ["plan", "create", "library", "learn"];
+  var PAGES = ["plan", "create", "library", "subs", "learn"];
   var OLD = { clip: "create", lib: "library" };   /* links from before the redesign */
 
   function go(name) {
@@ -66,6 +66,7 @@ window.CC = (function () {
     renderTeamNav();
     window.Library.refresh();
     window.Practice.loadTeam();
+    window.Subs.refresh();
     Sync.soon();
   }
 
@@ -111,6 +112,7 @@ window.CC = (function () {
     window.Practice.attachSync(planSync);
     Sync.onChange(window.Practice.renderSync);
     window.Course.init();
+    window.Subs.init();
     wireNav();
     wireTeam();
     teamChanged();

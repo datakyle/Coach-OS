@@ -542,6 +542,55 @@ html.noscroll, html.noscroll body { overflow: hidden; }
 .crnav .btn.primary:only-child { margin-left: auto; }
 @media (max-width: 759px) { .crhead h2 { font-size: 32px; } .crclock { font-size: 60px; } }
 
+/* ===================== sub packages ===================== */
+.sbchips { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-bottom: 14px; }
+@media (min-width: 900px) { .sbchips { grid-template-columns: repeat(5, minmax(0,1fr)); } }
+.sbchip {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; min-height: 64px;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--hair); border-radius: 4px; padding: 10px 12px; cursor: pointer;
+}
+.sbchip b { font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; line-height: 1.1; }
+.sbchip span { font-size: 12.5px; color: var(--muted); }
+.sbchip:focus-visible { outline: 2px solid var(--move); outline-offset: 2px; }
+.sbchip.on { background: var(--ball); border-color: var(--ball); color: #fff; }
+.sbchip.on span { color: #fff; opacity: .9; }
+.sbmain { max-width: 640px; padding: 14px 14px 16px; }
+.sbtitle { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 10px; }
+.sbtitle h2 { font-family: var(--display); font-size: 30px; font-weight: 600; margin: 0; letter-spacing: .01em; }
+.sbwhen { font-family: var(--display); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--ball); }
+.sbdef { margin: 4px 0 10px; color: var(--muted); }
+.sbslot {
+  display: grid; grid-template-columns: 54px minmax(0,1fr); align-items: center; gap: 12px;
+  background: var(--sunk); border: 1px solid var(--hair); border-radius: 4px; padding: 10px 12px; margin-bottom: 8px;
+}
+.sbpos {
+  height: 42px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--hair);
+  border-radius: 4px; font-family: var(--display); font-size: 20px; font-weight: 600; color: var(--ball);
+}
+.sbwho { font-family: var(--display); font-size: 30px; font-weight: 600; line-height: 1.05; letter-spacing: .01em; }
+.sbrole { color: var(--muted); font-size: 14px; margin-top: 2px; }
+.sbslot.empty .sbwho { color: var(--muted); }
+.sbslot.dup { border-color: var(--ball); }
+.sbbench { display: flex; flex-wrap: wrap; gap: 6px; }
+.sbbench span { background: var(--sunk); border: 1px solid var(--hair); border-radius: 999px; padding: 5px 12px; font-size: 14px; color: var(--muted); }
+.sbwarn { color: var(--ball); font-size: 13.5px; margin: 8px 0 0; }
+.sblock { max-width: 480px; }
+.sbin {
+  width: 100%; font-family: var(--body); font-size: 16px; color: var(--ink); background: var(--sunk);
+  border: 1px solid var(--hair); border-radius: 3px; padding: 8px 10px; min-height: 40px;
+}
+.sbin:focus-visible { outline: 2px solid var(--move); outline-offset: 1px; }
+textarea.sbin { min-height: 84px; resize: vertical; }
+#sbio { margin-top: 8px; min-height: 110px; }
+.sbrrow { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.sbnum { width: 26px; flex: none; text-align: center; color: var(--muted); font-weight: 600; }
+.sbpkg { border: 1px solid var(--hair); border-radius: 4px; padding: 10px 12px; margin-bottom: 8px; background: var(--surface); }
+.sbpkg > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; min-height: 36px; align-content: center; }
+.sbpkg .field { margin-top: 8px; }
+.sbed { display: grid; grid-template-columns: 84px minmax(0,1fr); gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--hair); }
+.sbed .sbrolein { grid-column: 1 / -1; }
+.btn[disabled] { opacity: .4; cursor: default; }
+
 /* ===================== sign in ===================== */
 dialog#signin {
   border: 1px solid var(--hair); border-radius: 12px; padding: 22px; width: min(380px, 92vw);
@@ -583,7 +632,7 @@ dialog#signin .note { margin: 0 0 14px; }
 /* ===================== print: just the sheet ===================== */
 @media print {
   @page { size: letter; margin: 0.5in; }
-  .sidenav, .pagehead, #planEdit, .pubbar, .pubwrap > aside, #page-create, #page-library, #page-learn, .toast { display: none !important; }
+  .sidenav, .pagehead, #planEdit, .pubbar, .pubwrap > aside, #page-create, #page-library, #page-subs, #page-learn, .toast { display: none !important; }
   .shell { display: block; }
   main { padding: 0; }
   body { background: #fff; }

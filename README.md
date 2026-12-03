@@ -6,8 +6,8 @@ Personal high school basketball coaching program.
 
 **Live:** https://datakyle.github.io/Coach-OS/
 
-Four pages in a sidebar: Practice Plan, Play Creator, Play Library, Player
-Course. No build step and no server of its own.
+Five pages in a sidebar: Practice Plan, Play Creator, Play Library, Sub
+Packages, Player Course. No build step and no server of its own.
 
 ## Practice Plan
 
@@ -65,6 +65,29 @@ Creator.
 - Signed out, plays stay on this device and sync the next time you sign in.
 - **Backup** copies your plays out as text, or pastes them back in.
 
+## Sub Packages
+
+Named five-man groups for game situations, so you know who to put on the floor
+without thinking. Five come preloaded: **Under 2 Min**, **Free Throw**,
+**Rebound**, **Press Break** and **Lockdown D**.
+
+**Board** is the game view. Tap a package and the five on the floor show in
+large type with their position and role, plus a one-line definition and the
+bench. It is open to anyone holding the device.
+
+**Edit** needs the Coach OS password (the same sign-in as the sidebar). Until
+you sign in, Edit shows a lock and nothing can be changed.
+
+- Rename the 8 players, or add and remove players.
+- Set the name, the situation ("when to use it") and a short definition.
+- Pick the position and player for each of the five slots, and type the role.
+- Add, duplicate, reorder or delete packages.
+- **Backup** copies everything out as text, or pastes it back in.
+
+The lock is a speed bump for a shared iPad, not real security. Roster names and
+lineups stay in this browser only (`cc.subs.v1`) and are never written to the
+repo, which is public. The starting roster is Player 1 to Player 8.
+
 ## Player Course
 
 Weekly lessons for the players, written in plain English. Send them
@@ -101,7 +124,7 @@ step with your Firebase account:
   including deletes made while offline.
 - The Play Library and History panel each show when they last synced.
 
-Player Course progress and display settings stay on each device.
+Player Course progress, Sub Packages and display settings stay on each device.
 
 `data/plans.json` and `data/plays.json` are the shared copies in this repo.
 Anything in them that your browser has not seen is merged in on load, and local
@@ -111,12 +134,13 @@ shows up on the iPad without a database.
 ## Layout
 
 ```
-index.html          sidebar and the four pages
+index.html          sidebar and the five pages
 css/app.css         everything visual
 js/store.js         localStorage, the play library, and the repo merge
 js/court.js         formations, replay, and drawing a court (used twice)
 js/creator.js       Play Creator
 js/library.js       Play Library and its viewer
+js/subs.js          Sub Packages: Board and password-locked Edit
 js/practice.js      Practice Plan: edit, publish, PDF
 js/course-data.js   Player Course lessons (edit this to add weeks)
 js/course.js        Player Course page
