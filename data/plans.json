@@ -10341,34 +10341,14 @@
   {
     "id": "2026-12-06",
     "date": "2026-12-06",
-    "start": "16:00",
-    "focus": "Inbounds and End of the Quarter: Win the Little Moments",
-    "tagline": "Know your spot. Win the last shot. Talk on every pass.",
+    "start": "17:00",
+    "focus": "Play Work: Every Play, Action, Inbounds and Motion",
+    "tagline": "Know every play. Run it to the end. Talk on every pass.",
     "items": [
-      {
-        "mins": 5,
-        "title": "Circle Up",
-        "note": "Game Thursday Dec 10 vs Christ Prep. This week is the little moments that win close games: inbounds under our basket and the last shot of the quarter. Today we install the end of quarter. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
-        "visual": {
-          "circle": [
-            280,
-            300,
-            70,
-            8
-          ],
-          "c": {
-            "Head": [
-              280,
-              300
-            ]
-          },
-          "coach": "Head coach in the middle: game Thursday vs Christ Prep, this week is inbounds and the end of the quarter, today we install the last shot. Assistants set out balls for Oregon Passing."
-        }
-      },
       {
         "mins": 10,
         "title": "Game Warmup",
-        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Three days off. Get the legs back.",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Three days off. Get the legs back. Two non-negotiables today: talk every possession, and never get beat standing still.",
         "visual": {
           "o": {
             "1": [
@@ -10445,7 +10425,7 @@
         }
       },
       {
-        "mins": 6,
+        "mins": 5,
         "title": "Oregon Passing",
         "note": "Ball security. Call the name before you pass. Pass must hit the hands. 2-minute rounds, beat the last round. Bad pass or silent pass is a redo.",
         "visual": {
@@ -10517,178 +10497,261 @@
         }
       },
       {
-        "mins": 12,
-        "title": "Shell Drill: Stage 4",
-        "note": "Pack line, Stage 4, game speed. Ball, Gap, Help called out loud on every pass. Force middle. Drive middle, help stops it, kick out, helper closes out short and forces middle. All five box out. A baseline drive or a late rotation, the group runs a down and back. Stop plus a box out is a point for the defense. Silent defense is a redo.",
+        "mins": 10,
+        "title": "Play Review: Every Play Once",
+        "note": "Every play we run, one time each, walk then half speed: Line, Box, Square, Triangle, Action, Motion, KC. I call the play, everyone says his spot, then run it to the end. No stopping to fix it. We fix it later.",
         "visual": {
-          "pack": true,
           "o": {
             "1": [
               280,
-              353
+              318
             ],
             "2": [
-              468,
-              231
+              470,
+              230
             ],
             "3": [
-              92,
-              231
+              90,
+              230
             ],
             "4": [
-              62,
-              66
+              360,
+              120
+            ],
+            "5": [
+              200,
+              120
             ]
           },
           "d": {
             "1": [
-              262,
-              300,
-              "BALL"
+              228,
+              244
             ],
             "2": [
-              360,
-              175,
-              "HELP"
+              332,
+              244
             ],
             "3": [
-              185,
-              190,
-              "HELP"
+              162,
+              150
             ],
             "4": [
-              230,
-              110,
-              "HELP"
-            ]
-          },
-          "c": {
-            "B": [
-              498,
-              66
+              398,
+              150
             ],
-            "A": [
-              468,
-              280
+            "5": [
+              280,
+              138
             ]
           },
           "ball": [
             280,
-            353
+            318
+          ],
+          "label": "I call it, you say your spot, run it once to the end. Next play.",
+          "coach": "Head coach at the top calls each play and keeps the pace, about a minute and a half each. Assistants A and B play the back of the 2-3 for the zone plays and guard the gaps for the man plays."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Action: Install and Run",
+        "note": "Walk it once, then full speed. 5 out setup. Pass to the right side, the passer cuts down the middle to the baseline. The cutter screens for the right corner. The corner pops out for 3. They deny the pass to the right side: the point dribbles at the denied wing, and he cuts backdoor. Freeze and ask: who screens, who shoots, what if they deny?",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              340
+            ],
+            "2": [
+              450,
+              250
+            ],
+            "3": [
+              110,
+              250
+            ],
+            "4": [
+              500,
+              80
+            ],
+            "5": [
+              60,
+              80
+            ]
+          },
+          "ball": [
+            280,
+            340
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                280,
+                340
+              ],
+              "b": [
+                450,
+                250
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                280,
+                340
+              ],
+              "b": [
+                440,
+                100
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                500,
+                80
+              ],
+              "b": [
+                470,
+                190
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              280,
+              385
+            ],
+            "A": [
+              420,
+              230
+            ],
+            "B": [
+              480,
+              110
+            ]
+          },
+          "label": "Pass right and cut, screen for the corner, pop for 3. Denied: dribble at the wing, backdoor.",
+          "coach": "Head coach at the top calls each phase out loud. Assistant A guards the right wing and denies every third rep so we run the counter. Assistant B guards the right corner and checks the screen is set."
+        }
+      },
+      {
+        "mins": 14,
+        "title": "Split: Action Reps / Dunker Spot / Drive and Kick",
+        "note": "Five run Action at the main basket. Everyone else goes to the far basket with his group. Rotate at 7 minutes. Coaches tell each player his station. Dunker spot group: the dunker spot is on the baseline, just outside the lane. Sit there low, hands ready. Ball drives the middle and your man helps, slide to the rim. Catch, no dribble, two-foot finish. Drive and kick group: drive the gap. Help comes: dump it to the dunker spot or kick it to the corner. Help stays: finish. Catch it ready and shoot it. First to 7.",
+        "visual": {
+          "o": {
+            "D": [
+              200,
+              66
+            ],
+            "1": [
+              450,
+              230
+            ],
+            "2": [
+              500,
+              72
+            ]
+          },
+          "d": {
+            "H": [
+              235,
+              120,
+              "HELP"
+            ]
+          },
+          "ball": [
+            450,
+            230
           ],
           "lines": [
             {
               "t": "dribble",
               "a": [
-                280,
-                353
+                450,
+                230
               ],
               "b": [
-                290,
-                265
+                340,
+                160
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                235,
+                120
+              ],
+              "b": [
+                300,
+                140
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                200,
+                66
+              ],
+              "b": [
+                250,
+                88
               ]
             },
             {
               "t": "pass",
               "a": [
-                290,
-                265
+                340,
+                160
               ],
               "b": [
-                468,
-                231
-              ]
-            },
-            {
-              "t": "closeout",
-              "a": [
-                360,
-                175
-              ],
-              "b": [
-                448,
-                215
+                500,
+                72
               ]
             }
           ],
-          "nobase": [
-            [
-              470,
-              150
+          "c": {
+            "A": [
+              140,
+              230
             ],
-            [
-              505,
-              160
+            "B": [
+              300,
+              200
+            ],
+            "Head": [
+              280,
+              385
             ]
-          ],
-          "label": "Drive, kick, the helper closes out short and forces middle.",
-          "coach": "Assistant B fills the right corner on offense. Assistant A plays a wing. Head coach above the top of the key: freeze and ask one guy his job, count baseline drives and late rotations."
+          },
+          "label": "Far basket. D sits in the dunker spot: baseline, just outside the lane. Driver goes middle. Help comes: dump it or kick it. Help stays: finish.",
+          "coach": "Head coach runs the five on Action at the main basket and blows the horn at 7 minutes to rotate. Assistant A feeds the dunker spot group: catch, no dribble, two-foot finish. Assistant B plays the helper for the drive and kick group: steps up on some drives, stays home on others, so they have to read it."
         }
       },
       {
-        "mins": 10,
-        "title": "Inbounds: Box Man, Square, Box Zone",
-        "note": "Under our basket. Walk Box Man, then Square, then Box Zone, 5 on 0. Everyone says his spot before the ball is handed in. Box Man and Square are against man. Box Zone is against a zone. Then live against coaches. Inbounder slaps the ball to start it. 5 seconds, so get there fast. A clean catch and a score is 2. A turnover or a 5-second call, the group runs a down and back.",
+        "mins": 7,
+        "title": "Vegas Closeouts",
+        "note": "Start in help. Ball goes to the wing. Sprint the first two-thirds, then short chop steps. Get low, two hands up. Push him middle, into help. Never give up baseline. Shooter: close and hands up. Driver: stay in front, force middle. Last 3 minutes live, games to 3.",
         "visual": {
+          "pack": true,
           "o": {
             "1": [
               280,
-              36
+              318
             ],
             "2": [
-              210,
-              120
-            ],
-            "3": [
-              350,
-              120
-            ],
-            "4": [
-              210,
-              230
-            ],
-            "5": [
-              350,
-              230
-            ]
-          },
-          "ball": [
-            280,
-            36
-          ],
-          "c": {
-            "Head": [
-              515,
-              260
-            ],
-            "A": [
-              250,
-              170
-            ],
-            "B": [
-              320,
-              170
-            ]
-          },
-          "label": "Ball under our basket. Say your spot, slap the ball, run Box Man, Square or Box Zone.",
-          "coach": "Assistants A and B defend in the lane: in man for Box Man and Square, in a zone for Box Zone. Head coach on the sideline calls the play, checks every spot, and counts the 5 seconds out loud."
-        }
-      },
-      {
-        "mins": 12,
-        "title": "Split Stations: Catch, Rip and Go / Footwork",
-        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: Catch, Rip and Go. Jump stop, rip low, one hard dribble to a layup. Add a closeout: runs at you, drive. Sits, shoot. New guys at the far basket: Footwork Shooting and USA Pivots. Jump stop, pivot, rip through, shoot. Then add a closeout. Catch it ready, feet first.",
-        "visual": {
-          "o": {
-            "1": [
               470,
               230
             ]
           },
           "d": {
-            "1": [
-              300,
-              130
+            "2": [
+              350,
+              180,
+              "HELP"
             ]
           },
           "ball": [
@@ -10699,8 +10762,8 @@
             {
               "t": "pass",
               "a": [
-                300,
-                130
+                280,
+                318
               ],
               "b": [
                 470,
@@ -10710,156 +10773,15 @@
             {
               "t": "closeout",
               "a": [
-                300,
-                130
+                350,
+                180
               ],
               "b": [
                 445,
-                215
-              ]
-            },
-            {
-              "t": "dribble",
-              "a": [
-                470,
-                230
-              ],
-              "b": [
-                330,
-                150
+                220
               ]
             }
           ],
-          "c": {
-            "A": [
-              515,
-              330
-            ],
-            "B": [
-              60,
-              360
-            ],
-            "Head": [
-              280,
-              385
-            ]
-          },
-          "label": "Returners: catch, rip, read the closeout. New guys at the far basket: jump stop, pivot, shoot.",
-          "coach": "Assistant A with the Returners at the main basket: passes and closes out, sometimes hard, sometimes short, so they have to read it. Assistant B with the New guys at the far basket: checks the jump stop and pivots, then adds a closeout. Head coach floats and blows the horn."
-        }
-      },
-      {
-        "mins": 12,
-        "title": "Install: End of the Quarter",
-        "note": "Today's install. 2 minutes on the board, 10 on the floor. Under 30 seconds left, it's our ball: last shot is ours. 1 holds it at the top. Everyone in his spot. Nobody shoots early. At 10 seconds, I yell GO and call one of our plays. Shot is up by 3 seconds. Four crash, 1 sprints back. Then flip it: their last shot. No fouls. No layups. No open 3. Pack line, force middle, hands up, box out. Walk it, then live against coaches. Shot up before the horn is a point. A shot with more than 5 seconds left is a turnover.",
-        "visual": {
-          "o": {
-            "1": [
-              280,
-              330
-            ],
-            "2": [
-              110,
-              220
-            ],
-            "3": [
-              450,
-              220
-            ],
-            "4": [
-              60,
-              70
-            ],
-            "5": [
-              500,
-              70
-            ]
-          },
-          "ball": [
-            280,
-            330
-          ],
-          "c": {
-            "Head": [
-              515,
-              360
-            ],
-            "A": [
-              280,
-              285
-            ],
-            "B": [
-              380,
-              150
-            ]
-          },
-          "lines": [
-            {
-              "t": "dribble",
-              "a": [
-                280,
-                330
-              ],
-              "b": [
-                280,
-                270
-              ]
-            }
-          ],
-          "label": "Under 30 seconds: hold it at the top. GO at 10. Shot up by 3. Four crash, 1 gets back.",
-          "coach": "Assistant A at the board for 2 minutes, then guards the ball. Assistant B guards in the paint. Head coach on the sideline runs the clock out loud, yells GO at 10, and calls the play. Then flip it: assistants run the clock on offense and our five guard it."
-        }
-      },
-      {
-        "mins": 16,
-        "title": "Scenario Scrimmage",
-        "note": "Team 1 vs Team 2, games to 7. 4v4 with eight, coaches fill in for 5v5. Coach calls MAN or ZONE before each trip. Man is pack line: force middle. I mix in situations: a dead ball under our basket, run Box Man, Square or Box Zone. Under 30 seconds, last shot is ours. Under 30 seconds, last shot is theirs. Option A, scored for today: a clean inbounds and a score is 2, a shot up before the horn is 2, a talked stop is 1, a turnover or a baseline drive costs 2. Option B, scrimmage graded on three things: every inbounds caught clean, no shot before 5 seconds on a last shot, talk on every pass. Winners run the Victory Lap.",
-        "visual": {
-          "o": {
-            "1": [
-              280,
-              300
-            ],
-            "2": [
-              140,
-              230
-            ],
-            "3": [
-              420,
-              230
-            ],
-            "4": [
-              470,
-              90
-            ]
-          },
-          "d": {
-            "1": [
-              280,
-              265,
-              "BALL"
-            ],
-            "2": [
-              180,
-              200,
-              "GAP"
-            ],
-            "3": [
-              380,
-              200,
-              "GAP"
-            ],
-            "4": [
-              330,
-              120,
-              "HELP"
-            ]
-          },
-          "ball": [
-            280,
-            300
-          ],
-          "pack": true,
           "nobase": [
             [
               470,
@@ -10870,14 +10792,24 @@
               160
             ]
           ],
-          "label": "Game situations: dead ball under our basket, last shot of the quarter, their last shot.",
-          "coach": "Head coach on the sideline calls each situation and MAN or ZONE, picks Option A or B, keeps score. Assistant A counts clean inbounds and turnovers. Assistant B counts shots up before the horn and baseline drives. If we're 5v5, both assistants step in."
+          "c": {
+            "Head": [
+              280,
+              385
+            ],
+            "A": [
+              515,
+              330
+            ]
+          },
+          "label": "Sprint, then chop. Hands up. Force middle, never baseline.",
+          "coach": "Head coach at the top passes to the wing and watches the chop steps. Assistant A plays the wing: shoots on a short closeout, drives baseline on a bad one. Assistant B runs a second line on the other wing."
         }
       },
       {
-        "mins": 7,
-        "title": "Pressure Free Throws",
-        "note": "Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "mins": 4,
+        "title": "Free Throws",
+        "note": "Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally.",
         "visual": {
           "lane": true,
           "o": {
@@ -10896,7 +10828,101 @@
               260
             ]
           },
-          "coach": "Head coach off the lane with the tally and today's counts from the assistants. Break the huddle. Assistants rebound and collect balls."
+          "coach": "Head coach off the lane keeps the tally. Assistants rebound, then set up the scrimmage."
+        }
+      },
+      {
+        "mins": 30,
+        "title": "Scenario Scrimmage",
+        "note": "Team 1 vs Team 2, 4v4 with eight, coaches fill in for 5v5. Pack line on defense: force middle. I call the situation each trip. A dead ball under our basket: run Box Man, Square or Box Zone. Half court: I call Action or Motion. Run it to the end. Option A, scored for today: a clean inbounds and a score is 2, a play run to the end and a score is 2, a talked stop is 1, a turnover or a baseline drive costs 2. Option B, scrimmage graded on three things: every inbounds caught clean, every play run to the end, talk on every pass. Winners run the Victory Lap.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              340
+            ],
+            "2": [
+              450,
+              250
+            ],
+            "3": [
+              110,
+              250
+            ],
+            "4": [
+              500,
+              80
+            ],
+            "5": [
+              60,
+              80
+            ]
+          },
+          "ball": [
+            280,
+            340
+          ],
+          "d": {
+            "1": [
+              280,
+              300,
+              "BALL"
+            ],
+            "2": [
+              390,
+              210,
+              "GAP"
+            ],
+            "3": [
+              170,
+              210,
+              "GAP"
+            ],
+            "4": [
+              430,
+              120,
+              "HELP"
+            ],
+            "5": [
+              130,
+              120,
+              "HELP"
+            ]
+          },
+          "pack": true,
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "label": "Coach calls the situation: inbounds under our basket, Action, or Motion. Run it to the end.",
+          "coach": "Head coach on the sideline calls each situation and the play, picks Option A or B, keeps score. Assistant A counts clean inbounds and turnovers. Assistant B counts plays run to the end and baseline drives. If we're 5v5, both assistants step in."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Review Lineup",
+        "note": "Game Thursday Dec 10 vs Christ Prep. I name the starters, then each sub package. Each player says his spot and his job back to me. Know who you check in for. Champion picks the next Circle Up question. Break the huddle.",
+        "visual": {
+          "circle": [
+            280,
+            300,
+            70,
+            8
+          ],
+          "c": {
+            "Head": [
+              280,
+              300
+            ]
+          },
+          "label": "Starters, then each sub package. Say your spot back.",
+          "coach": "Head coach in the middle with the Sub Packages page: names the starters and each sub package, gets every spot said back, then breaks the huddle. Assistants collect balls and the tally."
         }
       }
     ],
@@ -10911,6 +10937,6 @@
       }
     ],
     "announce": "Next practice: Tuesday Dec 8, 6:00 PM. Light day before the game. Next game: Thursday Dec 10 vs Christ Prep. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
-    "updated": 1796518738953
+    "updated": 1796567274466
   }
 ]
