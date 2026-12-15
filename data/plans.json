@@ -12173,13 +12173,13 @@
     "id": "2026-12-15",
     "date": "2026-12-15",
     "start": "18:00",
-    "focus": "Re-teach Week, Day 2: Help and Recover and the Trap at Full Speed",
-    "tagline": "Close out short. Chin it, pivot, pass. Five on the glass.",
+    "focus": "Defensive Shifts, Every Play, Press Break, Skill Work",
+    "tagline": "Know your shift. Run it to the end. Catch, breathe, read.",
     "items": [
       {
         "mins": 5,
         "title": "Circle Up",
-        "note": "Sunday we re-taught our two weakest numbers. Today, same two things with more pressure: help and recover with no baseline drives, and beating the trap at full speed. Syracuse Sets 3 and 4. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "note": "Today: our defensive shifts, every one of our plays, and the press break. While five are on the floor, three are at the far basket doing their own skill work. We rotate every 5 minutes. Everyone gets his skill card from the coaches. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2.",
         "visual": {
           "circle": [
             280,
@@ -12193,8 +12193,8 @@
               300
             ]
           },
-          "label": "Same two fixes as Sunday. Faster, and with pressure.",
-          "coach": "Head coach in the middle: name the two numbers we're fixing this week and today's focus. Split Team 1 / Team 2 and the station groups. Assistants set the Syracuse cones."
+          "label": "Shifts, plays, press break. Five on the floor, three on skill work, rotate every 5 minutes.",
+          "coach": "Head coach in the middle: name the focus and explain the rotation. Hand out the skill cards. Assistants set the Syracuse cones."
         }
       },
       {
@@ -12370,7 +12370,7 @@
         }
       },
       {
-        "mins": 6,
+        "mins": 5,
         "title": "Oregon Passing",
         "note": "Tired legs, good passes. Call the name before you pass. Pass must hit the hands. 2-minute rounds, beat the last round. Bad pass or silent pass is a redo.",
         "visual": {
@@ -12442,326 +12442,165 @@
         }
       },
       {
-        "mins": 12,
-        "title": "Closeout and Recover",
-        "note": "Sunday we walked help and recover. Today it's live. 6 minutes of 1v1 closeouts from help: sprint, then chop steps, push him middle. 2 dribbles, games to 3. Then 6 minutes of 2v2 help and recover. Ball drives middle, help stops it, kick out, helper closes out short. Open kick-out 3 is 3 and the defense runs. A baseline drive, the defense runs.",
+        "mins": 30,
+        "title": "Defensive Shifts: 2-3, 1-3-1, Horns, Man",
+        "note": "Five on the floor, three on skill work. Rotate every 5 minutes. Coaches move the ball, the defense shifts on every pass and says its job out loud. 2-3, 8 minutes: ball at the top, both guards up. Ball to the wing, that guard takes him and the other guard drops to the free throw line. Ball to the corner, the forward goes out, the center fronts the block, the weak-side forward guards the rim. 1-3-1, 7 minutes: top man pressures the ball. Ball to the wing, that wing takes him, the middle stays at the high post, the baseline man runs to the ball side block, the weak-side wing guards the rim. Ball to the corner, the baseline man takes him. Horns, 7 minutes: two bigs at the elbows, wings in the corners. Big sets the ball screen: his man calls SCREEN early and steps out, the ball's man goes over the top, everyone else stays in the pack. Man, 8 minutes: pack line. Ball, Gap, Help on every pass. Force middle, never baseline. Walk each one, then speed. A late or silent shift is a redo. Skill work, far basket: the three who are out work on their own card. Catch and finish: chin it, finish strong, putbacks off the glass. Hit a wall? Kick it, don't force it. Catch and shoot: feet ready before the catch, same form every shot, quick release, move without the ball to get open. Catch, breathe, read: catch it, triple threat, take a breath, see the floor, then shoot, drive or pass. Drive with your head up: see the help, then pass or finish. Finish every turn with 4 free throws.",
         "visual": {
-          "pack": true,
-          "o": {
-            "1": [
-              280,
-              335
-            ],
-            "2": [
-              465,
-              230
-            ]
-          },
+          "o": {},
           "d": {
             "1": [
-              280,
-              298,
+              425,
+              205,
               "BALL"
             ],
             "2": [
-              360,
-              185,
-              "HELP"
+              290,
+              205
+            ],
+            "3": [
+              380,
+              112
+            ],
+            "4": [
+              300,
+              112
+            ],
+            "5": [
+              225,
+              105,
+              "RIM"
             ]
           },
-          "ball": [
-            280,
-            335
-          ],
-          "lines": [
-            {
-              "t": "dribble",
-              "a": [
-                280,
-                335
-              ],
-              "b": [
-                290,
-                255
-              ]
-            },
-            {
-              "t": "pass",
-              "a": [
-                290,
-                255
-              ],
-              "b": [
-                465,
-                230
-              ]
-            },
-            {
-              "t": "closeout",
-              "a": [
-                360,
-                185
-              ],
-              "b": [
-                442,
-                218
-              ]
-            }
-          ],
-          "nobase": [
-            [
-              470,
-              150
-            ],
-            [
-              505,
-              160
-            ]
-          ],
           "c": {
             "Head": [
               280,
-              395
+              345
             ],
             "A": [
-              515,
-              330
-            ],
-            "B": [
-              60,
-              330
-            ]
-          },
-          "label": "Drive middle, help stops it, kick, closeout short, force middle.",
-          "coach": "Head coach at the top runs the main group and calls the score. Assistant A on the right sideline calls any baseline drive and any long closeout. Assistant B runs a second group at the far basket the same way."
-        }
-      },
-      {
-        "mins": 12,
-        "title": "Split Stations: 2v2 Drive and Kick / Catch, Rip and Go",
-        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: 2v2 Drive and Kick. Touch the paint before any shot. Help comes: kick it. Kick-out 3 counts 2. First to 7. New guys at the far basket: Catch, Rip and Go. Jump stop, rip low, one hard dribble to a layup. Then add a closeout: runs at you, drive; sits, shoot.",
-        "visual": {
-          "pack": true,
-          "o": {
-            "1": [
-              280,
-              335
-            ],
-            "2": [
-              480,
-              75
-            ]
-          },
-          "d": {
-            "1": [
-              280,
-              298,
-              "BALL"
-            ],
-            "2": [
-              395,
-              140,
-              "HELP"
-            ]
-          },
-          "ball": [
-            280,
-            335
-          ],
-          "lines": [
-            {
-              "t": "dribble",
-              "a": [
-                280,
-                335
-              ],
-              "b": [
-                310,
-                215
-              ]
-            },
-            {
-              "t": "pass",
-              "a": [
-                310,
-                215
-              ],
-              "b": [
-                480,
-                75
-              ]
-            }
-          ],
-          "c": {
-            "A": [
-              515,
-              330
+              465,
+              215
             ],
             "B": [
               60,
               360
-            ],
-            "Head": [
-              280,
-              390
             ]
           },
-          "label": "Returners: touch the paint, kick if help comes. New guys at the far basket: catch, rip, go.",
-          "coach": "Assistant A with the Returners at the main basket: keeps score and checks for a paint touch before every shot. Assistant B with the New guys at the far basket: closes out on the catch, sometimes hard, sometimes short, so they read it. Head coach floats and blows the horn."
-        }
-      },
-      {
-        "mins": 10,
-        "title": "Press Break: Beat the Trap, Full Speed",
-        "note": "Same answer as Sunday, now full speed. 3 takes it out fast. 1 and 4 bring it up. 2 flashes to the middle at half court. 5 runs long. Never dribble into the corner. Trapped? Chin it, pivot, fake high, pass low. Middle first, then long. The trap can come on any pass. Past half in under 8 seconds. A turnover, the group runs a down and back.",
-        "visual": {
-          "o": {
-            "3": [
-              280,
-              46
-            ],
-            "1": [
-              160,
-              230
-            ],
-            "4": [
-              400,
-              230
-            ],
-            "2": [
-              280,
-              320
-            ],
-            "5": [
-              470,
-              330
-            ]
-          },
-          "ball": [
-            296,
-            36
-          ],
           "lines": [
             {
               "t": "pass",
               "a": [
                 280,
-                36
+                345
               ],
               "b": [
-                160,
-                230
+                465,
+                215
               ]
             },
             {
-              "t": "cut",
+              "t": "slide",
               "a": [
-                280,
-                320
+                340,
+                190
               ],
               "b": [
-                280,
-                260
+                425,
+                205
               ]
             },
             {
-              "t": "cut",
+              "t": "slide",
               "a": [
-                470,
-                330
+                220,
+                190
               ],
               "b": [
-                470,
-                395
+                290,
+                205
               ]
             }
           ],
-          "c": {
-            "A": [
-              200,
-              200
-            ],
-            "B": [
-              345,
-              200
-            ],
-            "Head": [
-              515,
-              260
-            ]
-          },
-          "label": "Our baseline is at the top. Trap comes on the first or second pass. Chin it, pivot, fake high, pass low.",
-          "coach": "Assistants A and B press at full speed. They trap the first pass on some reps and the second pass on others, hands up, no fouls. Head coach on the sideline counts the 8 seconds out loud and freezes on the trap: where is your outlet?"
+          "label": "2-3 shown, ball at the wing. Walk 2-3, then 1-3-1, then Horns, then man.",
+          "coach": "Head coach at the top and Assistant A on the wing are the offense: pass it around, hold it, make them shift, freeze and ask one guy his job. Head coach calls the rotation every 5 minutes. Assistant B runs skill work at the far basket with the three who are out, using each player's skill card."
         }
       },
       {
-        "mins": 12,
-        "title": "Game 4v4 (or 5v5): Pressure Day",
-        "note": "Team 1 vs Team 2, full court, games to 7. 4v4 with eight, coaches fill in for 5v5. Man only. Pack line, force middle. Coaches trap the first pass after a make. Option A, scored for today: a talked stop with a short closeout is 2, a paint touch then a basket is 2, a turnover or a baseline drive costs 2. Option B, scrimmage graded on three things: no baseline drives, closeouts short and under control, under 3 turnovers a team. Winners run the Victory Lap.",
+        "mins": 20,
+        "title": "Offense: Every Play, Then Press Break",
+        "note": "Same rotation: five on the floor, three on skill work, rotate every 5 minutes. 14 minutes: every play we run, walk then speed: Line, Box, Square, Triangle, Action, Motion, KC. I call it, everyone says his spot, run it to the end. No stopping to fix it. 6 minutes: press break against two coaches. 3 takes it out fast. 1 and 4 bring it up. 2 flashes to the middle. 5 runs long. Trapped? Chin it, pivot, fake high, pass low. Past half in under 8 seconds. Skill work, far basket: the three who are out work on their own card. Catch and finish: chin it, finish strong, putbacks off the glass. Hit a wall? Kick it, don't force it. Catch and shoot: feet ready before the catch, same form every shot, quick release, move without the ball to get open. Catch, breathe, read: catch it, triple threat, take a breath, see the floor, then shoot, drive or pass. Drive with your head up: see the help, then pass or finish. Finish every turn with 4 free throws.",
         "visual": {
           "o": {
             "1": [
               280,
-              300
+              340
             ],
             "2": [
-              140,
-              230
+              460,
+              250
             ],
             "3": [
-              420,
-              230
+              100,
+              250
             ],
             "4": [
-              470,
-              90
-            ]
-          },
-          "d": {
-            "1": [
-              280,
-              265,
-              "BALL"
+              490,
+              75
             ],
-            "2": [
-              180,
-              200,
-              "GAP"
-            ],
-            "3": [
-              380,
-              200,
-              "GAP"
-            ],
-            "4": [
-              330,
-              120,
-              "HELP"
+            "5": [
+              70,
+              75
             ]
           },
           "ball": [
             280,
-            300
+            340
           ],
-          "pack": true,
-          "nobase": [
-            [
-              470,
-              150
+          "c": {
+            "Head": [
+              280,
+              392
             ],
-            [
-              505,
-              160
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              45,
+              360
             ]
+          },
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                280,
+                340
+              ],
+              "b": [
+                460,
+                250
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                280,
+                340
+              ],
+              "b": [
+                285,
+                140
+              ]
+            }
           ],
-          "label": "Man only. Help and recover, force middle, beat the trap, five on the glass.",
-          "coach": "Head coach on the sideline picks Option A or B and keeps score. Assistant A counts baseline drives and short closeouts. Assistant B traps the first pass after a make and counts turnovers. If we're 5v5, both assistants step in."
+          "label": "Every play once, walk then speed. Last 6 minutes: press break.",
+          "coach": "Head coach calls each play, about 2 minutes each, and the rotation every 5 minutes. Assistant A guards the gaps on the plays, then traps with the head coach on the press break. Assistant B stays on skill work at the far basket."
         }
       },
       {
-        "mins": 8,
+        "mins": 5,
         "title": "Pressure Free Throws",
-        "note": "Tired legs, like the fourth quarter. Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "note": "Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
         "visual": {
           "lane": true,
           "o": {
@@ -12795,6 +12634,6 @@
       }
     ],
     "announce": "Next practice: Thursday Dec 17, 6:00 PM. Hardest day of the week. No games until Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
-    "updated": 1797296312516
+    "updated": 1797341070397
   }
 ]
