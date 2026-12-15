@@ -12168,5 +12168,633 @@
     ],
     "announce": "Next practice: Tuesday Dec 15, 6:00 PM. Syracuse Sets 3 and 4, bring your legs. No games until Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
     "updated": 1797123503789
+  },
+  {
+    "id": "2026-12-15",
+    "date": "2026-12-15",
+    "start": "18:00",
+    "focus": "Re-teach Week, Day 2: Help and Recover and the Trap at Full Speed",
+    "tagline": "Close out short. Chin it, pivot, pass. Five on the glass.",
+    "items": [
+      {
+        "mins": 5,
+        "title": "Circle Up",
+        "note": "Sunday we re-taught our two weakest numbers. Today, same two things with more pressure: help and recover with no baseline drives, and beating the trap at full speed. Syracuse Sets 3 and 4. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "visual": {
+          "circle": [
+            280,
+            300,
+            70,
+            8
+          ],
+          "c": {
+            "Head": [
+              280,
+              300
+            ]
+          },
+          "label": "Same two fixes as Sunday. Faster, and with pressure.",
+          "coach": "Head coach in the middle: name the two numbers we're fixing this week and today's focus. Split Team 1 / Team 2 and the station groups. Assistants set the Syracuse cones."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Game Warmup",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Syracuse is next. Get loose.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                340,
+                80
+              ],
+              "b": [
+                340,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                450,
+                80
+              ],
+              "b": [
+                450,
+                385
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Dynamic warmup, baseline to half court and back. Captains call every move.",
+          "coach": "Captains run it. Head coach on the sideline watching energy and the clock. Assistants set the Syracuse cones."
+        }
+      },
+      {
+        "mins": 15,
+        "title": "Syracuse: Sets 3 and 4",
+        "note": "Sets 3 and 4 today. Team vs team. The group calls the variation out loud: FL, HC, BL, shuffle, backpedal. You are not done until your partner is done. Losing team claps the winners in.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "cones": [
+            [
+              30,
+              230
+            ],
+            [
+              530,
+              230
+            ]
+          ],
+          "lines": [
+            {
+              "t": "slide",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                230
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                385
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                340,
+                80
+              ],
+              "b": [
+                340,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                450,
+                385
+              ],
+              "b": [
+                450,
+                80
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "Sets 3 and 4. Sprint, shuffle, backpedal. Not done until your partner is done.",
+          "coach": "Head coach calls each set and checks the partner rule. Assistant A times each team and calls the winner. Assistant B makes sure the group calls the variation out loud."
+        }
+      },
+      {
+        "mins": 6,
+        "title": "Oregon Passing",
+        "note": "Tired legs, good passes. Call the name before you pass. Pass must hit the hands. 2-minute rounds, beat the last round. Bad pass or silent pass is a redo.",
+        "visual": {
+          "o": {
+            "1": [
+              130,
+              330
+            ],
+            "2": [
+              280,
+              200
+            ],
+            "3": [
+              430,
+              330
+            ]
+          },
+          "ball": [
+            130,
+            330
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                130,
+                330
+              ],
+              "b": [
+                280,
+                200
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                280,
+                200
+              ],
+              "b": [
+                430,
+                330
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                130,
+                330
+              ],
+              "b": [
+                250,
+                380
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              260
+            ],
+            "A": [
+              280,
+              70
+            ]
+          },
+          "label": "Call the name, pass to the hands, follow your pass.",
+          "coach": "Head coach counts passes out loud and calls redos on a silent or bad pass. Assistant A runs the clock on 2-minute rounds and calls the best round. Assistant B sets out cones for closeouts."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Closeout and Recover",
+        "note": "Sunday we walked help and recover. Today it's live. 6 minutes of 1v1 closeouts from help: sprint, then chop steps, push him middle. 2 dribbles, games to 3. Then 6 minutes of 2v2 help and recover. Ball drives middle, help stops it, kick out, helper closes out short. Open kick-out 3 is 3 and the defense runs. A baseline drive, the defense runs.",
+        "visual": {
+          "pack": true,
+          "o": {
+            "1": [
+              280,
+              335
+            ],
+            "2": [
+              465,
+              230
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              298,
+              "BALL"
+            ],
+            "2": [
+              360,
+              185,
+              "HELP"
+            ]
+          },
+          "ball": [
+            280,
+            335
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                280,
+                335
+              ],
+              "b": [
+                290,
+                255
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                290,
+                255
+              ],
+              "b": [
+                465,
+                230
+              ]
+            },
+            {
+              "t": "closeout",
+              "a": [
+                360,
+                185
+              ],
+              "b": [
+                442,
+                218
+              ]
+            }
+          ],
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "c": {
+            "Head": [
+              280,
+              395
+            ],
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              60,
+              330
+            ]
+          },
+          "label": "Drive middle, help stops it, kick, closeout short, force middle.",
+          "coach": "Head coach at the top runs the main group and calls the score. Assistant A on the right sideline calls any baseline drive and any long closeout. Assistant B runs a second group at the far basket the same way."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Split Stations: 2v2 Drive and Kick / Catch, Rip and Go",
+        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: 2v2 Drive and Kick. Touch the paint before any shot. Help comes: kick it. Kick-out 3 counts 2. First to 7. New guys at the far basket: Catch, Rip and Go. Jump stop, rip low, one hard dribble to a layup. Then add a closeout: runs at you, drive; sits, shoot.",
+        "visual": {
+          "pack": true,
+          "o": {
+            "1": [
+              280,
+              335
+            ],
+            "2": [
+              480,
+              75
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              298,
+              "BALL"
+            ],
+            "2": [
+              395,
+              140,
+              "HELP"
+            ]
+          },
+          "ball": [
+            280,
+            335
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                280,
+                335
+              ],
+              "b": [
+                310,
+                215
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                310,
+                215
+              ],
+              "b": [
+                480,
+                75
+              ]
+            }
+          ],
+          "c": {
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              60,
+              360
+            ],
+            "Head": [
+              280,
+              390
+            ]
+          },
+          "label": "Returners: touch the paint, kick if help comes. New guys at the far basket: catch, rip, go.",
+          "coach": "Assistant A with the Returners at the main basket: keeps score and checks for a paint touch before every shot. Assistant B with the New guys at the far basket: closes out on the catch, sometimes hard, sometimes short, so they read it. Head coach floats and blows the horn."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Press Break: Beat the Trap, Full Speed",
+        "note": "Same answer as Sunday, now full speed. 3 takes it out fast. 1 and 4 bring it up. 2 flashes to the middle at half court. 5 runs long. Never dribble into the corner. Trapped? Chin it, pivot, fake high, pass low. Middle first, then long. The trap can come on any pass. Past half in under 8 seconds. A turnover, the group runs a down and back.",
+        "visual": {
+          "o": {
+            "3": [
+              280,
+              46
+            ],
+            "1": [
+              160,
+              230
+            ],
+            "4": [
+              400,
+              230
+            ],
+            "2": [
+              280,
+              320
+            ],
+            "5": [
+              470,
+              330
+            ]
+          },
+          "ball": [
+            296,
+            36
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                280,
+                36
+              ],
+              "b": [
+                160,
+                230
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                280,
+                320
+              ],
+              "b": [
+                280,
+                260
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                470,
+                330
+              ],
+              "b": [
+                470,
+                395
+              ]
+            }
+          ],
+          "c": {
+            "A": [
+              200,
+              200
+            ],
+            "B": [
+              345,
+              200
+            ],
+            "Head": [
+              515,
+              260
+            ]
+          },
+          "label": "Our baseline is at the top. Trap comes on the first or second pass. Chin it, pivot, fake high, pass low.",
+          "coach": "Assistants A and B press at full speed. They trap the first pass on some reps and the second pass on others, hands up, no fouls. Head coach on the sideline counts the 8 seconds out loud and freezes on the trap: where is your outlet?"
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Game 4v4 (or 5v5): Pressure Day",
+        "note": "Team 1 vs Team 2, full court, games to 7. 4v4 with eight, coaches fill in for 5v5. Man only. Pack line, force middle. Coaches trap the first pass after a make. Option A, scored for today: a talked stop with a short closeout is 2, a paint touch then a basket is 2, a turnover or a baseline drive costs 2. Option B, scrimmage graded on three things: no baseline drives, closeouts short and under control, under 3 turnovers a team. Winners run the Victory Lap.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              300
+            ],
+            "2": [
+              140,
+              230
+            ],
+            "3": [
+              420,
+              230
+            ],
+            "4": [
+              470,
+              90
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              265,
+              "BALL"
+            ],
+            "2": [
+              180,
+              200,
+              "GAP"
+            ],
+            "3": [
+              380,
+              200,
+              "GAP"
+            ],
+            "4": [
+              330,
+              120,
+              "HELP"
+            ]
+          },
+          "ball": [
+            280,
+            300
+          ],
+          "pack": true,
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "label": "Man only. Help and recover, force middle, beat the trap, five on the glass.",
+          "coach": "Head coach on the sideline picks Option A or B and keeps score. Assistant A counts baseline drives and short closeouts. Assistant B traps the first pass after a make and counts turnovers. If we're 5v5, both assistants step in."
+        }
+      },
+      {
+        "mins": 8,
+        "title": "Pressure Free Throws",
+        "note": "Tired legs, like the fourth quarter. Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "visual": {
+          "lane": true,
+          "o": {
+            "1": [
+              280,
+              230
+            ]
+          },
+          "ball": [
+            280,
+            230
+          ],
+          "c": {
+            "Head": [
+              400,
+              260
+            ]
+          },
+          "coach": "Head coach off the lane with the tally and today's counts from the assistants. Break the huddle. Assistants rebound and collect balls."
+        }
+      }
+    ],
+    "extras": [
+      {
+        "title": "Hot Shot",
+        "note": "60 seconds, 5 spots worth 1 to 5."
+      },
+      {
+        "title": "Full Court Layup Competition",
+        "note": "2 minutes: drive layups then a 3, team score. Beat the record."
+      }
+    ],
+    "announce": "Next practice: Thursday Dec 17, 6:00 PM. Hardest day of the week. No games until Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
+    "updated": 1797296312516
   }
 ]
