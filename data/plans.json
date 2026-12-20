@@ -13311,5 +13311,564 @@
     ],
     "announce": "Next practice: Sunday Dec 20, 4:00 PM. End of game situations. No games until Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
     "updated": 1797469148790
+  },
+  {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "start": "16:00",
+    "focus": "End of Game Situations",
+    "tagline": "Know the score. Know the clock. Make the right play.",
+    "items": [
+      {
+        "mins": 5,
+        "title": "Circle Up",
+        "note": "Re-teach week is done. This week is end of game. Close games are won by the team that knows the score and the clock. Today: up 3, down 6, the 2-minute drill, and when we foul. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "visual": {
+          "circle": [
+            280,
+            300,
+            70,
+            8
+          ],
+          "c": {
+            "Head": [
+              280,
+              300
+            ]
+          },
+          "label": "This week: end of game. Know the score, know the clock.",
+          "coach": "Head coach in the middle: name the focus and split the groups. Assistants grab a phone stopwatch and set out balls."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Game Warmup",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Get loose.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                340,
+                80
+              ],
+              "b": [
+                340,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                450,
+                80
+              ],
+              "b": [
+                450,
+                385
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Baseline to half court and back. Captains call it.",
+          "coach": "Captains run it. Head coach on the sideline watching the clock. Assistants set up the scorer's spot on the sideline: stopwatch and a whiteboard for the score."
+        }
+      },
+      {
+        "mins": 6,
+        "title": "Oregon Passing",
+        "note": "Late in games, a bad pass loses it. Call the name before you pass. Pass must hit the hands. Three 2-minute rounds, beat the last round. Bad pass or silent pass is a redo.",
+        "visual": {
+          "o": {
+            "1": [
+              130,
+              330
+            ],
+            "2": [
+              280,
+              200
+            ],
+            "3": [
+              430,
+              330
+            ]
+          },
+          "ball": [
+            130,
+            330
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                130,
+                330
+              ],
+              "b": [
+                280,
+                200
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                280,
+                200
+              ],
+              "b": [
+                430,
+                330
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                130,
+                330
+              ],
+              "b": [
+                250,
+                380
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              260
+            ],
+            "A": [
+              280,
+              70
+            ]
+          },
+          "label": "Call the name, pass to the hands, follow your pass.",
+          "coach": "Head coach counts passes out loud and calls redos on a silent or bad pass. Assistant A runs the clock on 2-minute rounds and calls the best round. Assistant B sets out cones for stations."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Teach: End of Game Situations",
+        "note": "New install. 5 minutes on the board, 7 on the floor. Three calls, and everyone repeats them back. UP 3, their ball: no threes. Everyone guards the line, a high hand on every shot, no foul on a shooter. A 2 doesn't beat us. DOWN 6, under 2 minutes: hurry, don't rush. Paint touch or an open 3 in under 10 seconds. Then get back and get a stop. FOUL: only when I yell it. Foul the ball right away, before he passes. Hands on the ball, wrap him up, never the head, never a shooter. Walk each one, then speed. Freeze and ask: what's the score, what's the clock, what's your job?",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              325
+            ],
+            "2": [
+              462,
+              262
+            ],
+            "3": [
+              98,
+              262
+            ],
+            "4": [
+              480,
+              70
+            ],
+            "5": [
+              80,
+              70
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              292,
+              "BALL"
+            ],
+            "2": [
+              420,
+              228,
+              "NO 3"
+            ],
+            "3": [
+              140,
+              228,
+              "NO 3"
+            ],
+            "4": [
+              455,
+              88
+            ],
+            "5": [
+              105,
+              88
+            ]
+          },
+          "ball": [
+            296,
+            338
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "Up 3, their ball: everyone guards the line. High hand, no foul on a shooter.",
+          "coach": "Head coach at the board, then on the sideline: calls UP 3, DOWN 6 or FOUL and freezes to ask the score, clock and job. A runs the stopwatch. B plays the ball handler."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Split Stations: Closeout Drives / Footwork and USA Pivots",
+        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: Closeout Drives. Defender passes and closes out. Offense gets 2 dribbles. New rule today: up 3, so a high hand on the shot and no foul. Force middle, never baseline. Games to 3. New guys at the far basket: Footwork Shooting and USA Pivots. Jump stop, pivot, rip through, shoot. Then add a closeout. Strong pivots beat a late-game trap.",
+        "visual": {
+          "o": {
+            "1": [
+              470,
+              230
+            ]
+          },
+          "d": {
+            "1": [
+              300,
+              130
+            ]
+          },
+          "ball": [
+            470,
+            230
+          ],
+          "pack": true,
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                300,
+                130
+              ],
+              "b": [
+                470,
+                230
+              ]
+            },
+            {
+              "t": "closeout",
+              "a": [
+                300,
+                130
+              ],
+              "b": [
+                445,
+                215
+              ]
+            },
+            {
+              "t": "dribble",
+              "a": [
+                470,
+                230
+              ],
+              "b": [
+                360,
+                250
+              ]
+            }
+          ],
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "c": {
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              60,
+              360
+            ],
+            "Head": [
+              280,
+              385
+            ]
+          },
+          "label": "Returners: close out with a high hand, no foul, force middle. New guys at the far basket: jump stop, pivot, shoot.",
+          "coach": "Assistant A with the Returners at the main basket: keeps score and calls any foul on a shooter or any baseline drive. Assistant B with the New guys at the far basket: checks the jump stop and the pivot, then closes out on the shot. Head coach floats and blows the horn."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Press Break: Up 3, They Press",
+        "note": "We're up 3 with a minute left. They have to press and foul. 3 takes it out fast. 1 and 4 bring it up. 2 flashes to the middle. 5 runs long. Never dribble into the corner. Trapped? Chin it, pivot, fake high, pass low. Fouled? Good. Go shoot two. Past half in under 8 seconds. Five tries, then rotate. Goal is 4 of 5. A turnover, the group runs a down and back.",
+        "visual": {
+          "o": {
+            "3": [
+              280,
+              46
+            ],
+            "1": [
+              160,
+              230
+            ],
+            "4": [
+              400,
+              230
+            ],
+            "2": [
+              280,
+              320
+            ],
+            "5": [
+              470,
+              330
+            ]
+          },
+          "ball": [
+            296,
+            36
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                280,
+                36
+              ],
+              "b": [
+                160,
+                230
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                280,
+                320
+              ],
+              "b": [
+                280,
+                260
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                470,
+                330
+              ],
+              "b": [
+                470,
+                395
+              ]
+            }
+          ],
+          "d": {
+            "1": [
+              280,
+              90
+            ],
+            "2": [
+              235,
+              290
+            ],
+            "3": [
+              430,
+              290
+            ]
+          },
+          "c": {
+            "A": [
+              200,
+              200
+            ],
+            "B": [
+              350,
+              200
+            ],
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Our baseline is at the top. Beat the trap, past half in 8 seconds. Fouled? Go shoot two.",
+          "coach": "Assistants A and B press at full speed, trap the first pass, and foul the ball on the head coach's FOUL call. Head coach on the sideline counts the 8 seconds out loud and keeps the count: how many out of 5?"
+        }
+      },
+      {
+        "mins": 25,
+        "title": "Scenario Scrimmage: Win the Situation",
+        "note": "Team 1 vs Team 2. 4v4 with eight, coaches fill in for 5v5. I give the score and the clock, you play it out. Round 1: down 6, 2:00 left, our ball. Round 2: up 3, 0:30 left, their ball. Round 3: down 4, 1:00 left, their ball, FOUL is on. Then switch sides and play each one again. Pack line, force middle. Option A, scored: win the situation, your team gets 1 on the day's tally. Option B, scrimmage graded on three things: no threes given up when we're up 3, a good shot in under 10 seconds when we're down, every foul on the ball and none on a shooter. Winners run the Victory Lap.",
+        "visual": {
+          "pack": true,
+          "o": {
+            "1": [
+              280,
+              330
+            ],
+            "2": [
+              110,
+              231
+            ],
+            "3": [
+              450,
+              231
+            ],
+            "4": [
+              480,
+              80
+            ]
+          },
+          "d": {
+            "1": [
+              262,
+              290,
+              "BALL"
+            ],
+            "2": [
+              190,
+              195,
+              "GAP"
+            ],
+            "3": [
+              370,
+              195,
+              "GAP"
+            ],
+            "4": [
+              350,
+              115,
+              "HELP"
+            ]
+          },
+          "ball": [
+            296,
+            344
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                280,
+                330
+              ],
+              "b": [
+                255,
+                190
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                255,
+                190
+              ],
+              "b": [
+                480,
+                80
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "Down 6, 2:00 left: paint touch, then kick for an open 3. Under 10 seconds.",
+          "coach": "Head coach on the sideline sets each situation, picks Option A or B, and keeps score. Assistant A runs the stopwatch and calls the time out loud every 10 seconds. Assistant B counts fouls on a shooter and threes given up. If we're 5v5, Assistant B steps in and the head coach takes his count."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Pressure Free Throws",
+        "note": "Up 1, 10 seconds left. This is that shot. Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "visual": {
+          "lane": true,
+          "o": {
+            "1": [
+              280,
+              230
+            ]
+          },
+          "ball": [
+            280,
+            230
+          ],
+          "c": {
+            "Head": [
+              400,
+              260
+            ]
+          },
+          "coach": "Head coach off the lane with the tally and today's counts from the assistants. Break the huddle. Assistants rebound and collect balls."
+        }
+      }
+    ],
+    "extras": [
+      {
+        "title": "Rim War",
+        "note": "1v1 from the block, winner stays, first to 3 runs the Victory Lap."
+      },
+      {
+        "title": "Hot Shot",
+        "note": "60 seconds, 5 spots worth 1 to 5."
+      }
+    ],
+    "announce": "Next practice: Tuesday Dec 22, 6:00 PM. More end of game, with pressure. No games until Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
+    "updated": 1797728377976
   }
 ]
