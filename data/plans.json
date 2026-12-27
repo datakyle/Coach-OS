@@ -14460,5 +14460,534 @@
     ],
     "announce": "Thursday Dec 24 is Christmas Eve. We'll confirm in the group chat if we practice. If not, next practice is Sunday Dec 27, 4:00 PM. No games until Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
     "updated": 1797901115290
+  },
+  {
+    "id": "2026-12-27",
+    "date": "2026-12-27",
+    "start": "16:00",
+    "focus": "Scrimmage Week: Players Call It",
+    "tagline": "Read it. Call it. Run it.",
+    "items": [
+      {
+        "mins": 5,
+        "title": "Circle Up",
+        "note": "Welcome back from Christmas. Nine days until Legacy. This week is scrimmage week, and you run the offense. The point guard reads the defense and calls it. Coaches only freeze. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "visual": {
+          "circle": [
+            280,
+            300,
+            70,
+            8
+          ],
+          "c": {
+            "Head": [
+              280,
+              300
+            ]
+          },
+          "label": "Scrimmage week. You call it, coaches only freeze.",
+          "coach": "Head coach in the middle: name the focus and split the groups. Assistants set out balls and pinnies."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Game Warmup",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Five days off, so get loose. Lots of live play today.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                340,
+                80
+              ],
+              "b": [
+                340,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                450,
+                80
+              ],
+              "b": [
+                450,
+                385
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Baseline to half court and back. Captains call it.",
+          "coach": "Captains run it. Head coach on the sideline watching the clock. Assistants set out balls and pinnies for Team 1 and Team 2."
+        }
+      },
+      {
+        "mins": 7,
+        "title": "Passing Drill: 4v3 in the Paint",
+        "note": "Ball security first after the break. Four on offense around the paint, three on defense in the middle. 10 passes in a row and you get off. Fake before you pass. Call the name. A deflection or a bad pass starts the count over. Rotate every time a group gets to 10.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              260
+            ],
+            "2": [
+              190,
+              175
+            ],
+            "3": [
+              370,
+              175
+            ],
+            "4": [
+              280,
+              110
+            ]
+          },
+          "d": {
+            "1": [
+              250,
+              210
+            ],
+            "2": [
+              310,
+              210
+            ],
+            "3": [
+              280,
+              150
+            ]
+          },
+          "ball": [
+            296,
+            272
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                280,
+                260
+              ],
+              "b": [
+                190,
+                175
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                190,
+                175
+              ],
+              "b": [
+                370,
+                175
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              220
+            ],
+            "A": [
+              45,
+              220
+            ]
+          },
+          "label": "Fake before you pass. 10 in a row gets you off.",
+          "coach": "Head coach counts passes out loud and resets on a deflection or a bad pass. Assistant A runs the second group at the far basket if we have the bodies."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Teach: Read It, Call It",
+        "note": "New today. 3 minutes on the board, 7 on the floor. The point guard looks at the defense before he crosses half court. Man? Call one of our plays (Line, Box, Square, Triangle, Action, Motion, KC) or yell 5 OUT. Zone? Yell ZONE and we attack the holes: free throw line, short corners, across the top. Everyone repeats the call out loud. Walk it, then speed. Coaches show man or zone. Freeze and ask the point guard: what did you see, what did you call, why?",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              340
+            ],
+            "2": [
+              110,
+              240
+            ],
+            "3": [
+              450,
+              240
+            ],
+            "4": [
+              470,
+              80
+            ],
+            "5": [
+              90,
+              80
+            ]
+          },
+          "d": {
+            "1": [
+              240,
+              200
+            ],
+            "2": [
+              320,
+              200
+            ],
+            "3": [
+              175,
+              130
+            ],
+            "4": [
+              280,
+              115
+            ],
+            "5": [
+              385,
+              130
+            ]
+          },
+          "ball": [
+            296,
+            352
+          ],
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                90,
+                80
+              ],
+              "b": [
+                280,
+                205
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "Read it before half court. Zone? Yell ZONE.",
+          "coach": "Head coach teaches, then freezes: what did you see? A and B play defense and switch man or 2-3 without warning."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Shell Drill: Stage 4 Live",
+        "note": "5 on 5. Five defend, three plus two coaches on offense. 3-minute rounds, rotate after each one. Pack line, live. Ball, Gap, Help called out loud on every pass. Force middle, never baseline. Help stops the drive, closeout short, all five box out. A talked stop with a box out is 1. A baseline drive or a silent shift is a down and back for the five.",
+        "visual": {
+          "pack": true,
+          "o": {
+            "1": [
+              280,
+              330
+            ],
+            "2": [
+              100,
+              240
+            ],
+            "4": [
+              480,
+              75
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              292,
+              "BALL"
+            ],
+            "2": [
+              175,
+              200,
+              "GAP"
+            ],
+            "3": [
+              385,
+              200,
+              "GAP"
+            ],
+            "4": [
+              370,
+              120,
+              "HELP"
+            ],
+            "5": [
+              190,
+              120,
+              "HELP"
+            ]
+          },
+          "ball": [
+            296,
+            344
+          ],
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "c": {
+            "A": [
+              460,
+              240
+            ],
+            "B": [
+              80,
+              75
+            ],
+            "Head": [
+              515,
+              360
+            ]
+          },
+          "label": "Ball, Gap, Help on every pass. Force middle.",
+          "coach": "Assistants A and B play offense on the wing and in the corner and drive a lazy closeout. Head coach up top: freezes it and counts talked stops."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Split Stations: 2v2 Screen Defense / Catch and Shoot, Feet First",
+        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: 2v2 Screen Defense. Live ball screen and down screen. Screener's man calls it early. Over, under, switch. Talk first or the rep doesn't count. Games to 5. New guys at the far basket: Catch and Shoot, Feet First. Jump stop on two feet, elbow and short corner, 10 makes each. Short corner is a zone hole. Be ready to shoot it.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              330
+            ],
+            "2": [
+              330,
+              290
+            ]
+          },
+          "d": {
+            "1": [
+              270,
+              300,
+              "BALL"
+            ],
+            "2": [
+              350,
+              265,
+              "CALL IT"
+            ]
+          },
+          "ball": [
+            296,
+            344
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                290,
+                325
+              ],
+              "b": [
+                400,
+                260
+              ]
+            }
+          ],
+          "c": {
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              60,
+              360
+            ],
+            "Head": [
+              280,
+              385
+            ]
+          },
+          "label": "Returners: screener's man calls it early. New guys at the far basket: feet first, elbow and short corner.",
+          "coach": "Assistant A with the Returners at the main basket: keeps score and kills any rep where nobody talked first. Assistant B with the New guys at the far basket: counts makes and checks the two-foot jump stop. Head coach floats and blows the horn."
+        }
+      },
+      {
+        "mins": 28,
+        "title": "Scrimmage: Players Call It",
+        "note": "Team 1 vs Team 2. 4v4 with eight, coaches fill in for 5v5. Coaches call nothing. The point guard reads the defense and calls it out loud. Coaches change the defense between man and a 2-3 every few trips. Three 8-minute rounds, switch who brings it up each round. The last 4 minutes: down 6, 2:00 left, our ball. Pack line, force middle. Option A, scored: a basket off the right call is 2, a talked stop with a box out is 2, any other basket is 1. A turnover or no call costs 1. Option B, scrimmage graded on three things: a call on every trip, a paint touch before most shots, under 3 turnovers a team. Winners run the Victory Lap.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              330
+            ],
+            "2": [
+              110,
+              231
+            ],
+            "3": [
+              450,
+              231
+            ],
+            "4": [
+              480,
+              80
+            ]
+          },
+          "d": {
+            "1": [
+              240,
+              205
+            ],
+            "2": [
+              320,
+              205
+            ],
+            "3": [
+              175,
+              130
+            ],
+            "4": [
+              385,
+              130
+            ]
+          },
+          "ball": [
+            296,
+            344
+          ],
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                480,
+                80
+              ],
+              "b": [
+                420,
+                150
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                280,
+                330
+              ],
+              "b": [
+                280,
+                225
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "No calls from the bench. Read it, call it, run it.",
+          "coach": "Head coach on the sideline picks Option A or B, keeps score, and only freezes to ask what did you see. Assistant A tells the defense man or zone every few trips and counts trips with no call. Assistant B counts turnovers and talked stops. If we're 5v5, both assistants step in and count out loud."
+        }
+      },
+      {
+        "mins": 8,
+        "title": "Pressure Free Throws",
+        "note": "Tired legs after a long scrimmage. Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "visual": {
+          "lane": true,
+          "o": {
+            "1": [
+              280,
+              230
+            ]
+          },
+          "ball": [
+            280,
+            230
+          ],
+          "c": {
+            "Head": [
+              400,
+              260
+            ]
+          },
+          "coach": "Head coach off the lane with the tally and today's counts from the assistants. Break the huddle. Assistants rebound and collect balls."
+        }
+      }
+    ],
+    "extras": [
+      {
+        "title": "Rim War",
+        "note": "1v1 from the block, winner stays, first to 3 runs the Victory Lap."
+      },
+      {
+        "title": "Hot Shot",
+        "note": "60 seconds, 5 spots worth 1 to 5."
+      }
+    ],
+    "announce": "Next practice: Tuesday Dec 29, 6:00 PM. More scrimmage, you call it. Thursday Dec 31 is New Year's Eve. We'll confirm in the group chat if we practice. First game back is Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
+    "updated": 1798333155637
   }
 ]
