@@ -14989,5 +14989,520 @@
     ],
     "announce": "Next practice: Tuesday Dec 29, 6:00 PM. More scrimmage, you call it. Thursday Dec 31 is New Year's Eve. We'll confirm in the group chat if we practice. First game back is Tuesday Jan 5 at Legacy. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
     "updated": 1798333155637
+  },
+  {
+    "id": "2026-12-29",
+    "date": "2026-12-29",
+    "start": "18:00",
+    "focus": "Scrimmage Week: Read It, Call It, Beat the Press",
+    "tagline": "Read it. Call it. Take care of the ball.",
+    "items": [
+      {
+        "mins": 5,
+        "title": "Circle Up",
+        "note": "Scrimmage week, day 2. One week until Legacy. Sunday you called man or zone. Today the defense can also press, so you read that too. Coaches only freeze. Two non-negotiables: talk every possession, and never get beat standing still. Winners run is on. Split Team 1 / Team 2. Station groups: Returners and New guys.",
+        "visual": {
+          "circle": [
+            280,
+            300,
+            70,
+            8
+          ],
+          "c": {
+            "Head": [
+              280,
+              300
+            ]
+          },
+          "label": "Day 2. Read man, zone or press. Coaches only freeze.",
+          "coach": "Head coach in the middle: name the focus and split the groups. Assistants set the Syracuse cones and set out balls and pinnies."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Game Warmup",
+        "note": "Our game warmup, dynamic only. Captains lead it and call each move. Loud and on time. Syracuse is next. Get loose.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                340,
+                80
+              ],
+              "b": [
+                340,
+                385
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                450,
+                80
+              ],
+              "b": [
+                450,
+                385
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Baseline to half court and back. Captains call it.",
+          "coach": "Captains run it. Head coach on the sideline watching the clock. Assistants set the Syracuse cones and the scorer's spot: stopwatch and a whiteboard."
+        }
+      },
+      {
+        "mins": 15,
+        "title": "Syracuse: Sets 3 and 4",
+        "note": "Sets 3 and 4 today. Last week was 1 and 2. This is our conditioning before Legacy. Team vs team. The group calls the variation out loud: FL, HC, BL, shuffle, backpedal. You are not done until your partner is done. Losing team claps the winners in.",
+        "visual": {
+          "o": {
+            "1": [
+              110,
+              60
+            ],
+            "2": [
+              220,
+              60
+            ],
+            "3": [
+              340,
+              60
+            ],
+            "4": [
+              450,
+              60
+            ]
+          },
+          "cones": [
+            [
+              30,
+              230
+            ],
+            [
+              530,
+              230
+            ]
+          ],
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                110,
+                80
+              ],
+              "b": [
+                110,
+                385
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                220,
+                80
+              ],
+              "b": [
+                220,
+                230
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                340,
+                385
+              ],
+              "b": [
+                340,
+                80
+              ]
+            },
+            {
+              "t": "slide",
+              "a": [
+                450,
+                80
+              ],
+              "b": [
+                450,
+                385
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "Sets 3 and 4. Sprint, shuffle, backpedal. Not done until your partner is done.",
+          "coach": "Head coach calls each set and checks the partner rule. Assistant A times each team and calls the winner. Assistant B makes sure the group calls the variation out loud."
+        }
+      },
+      {
+        "mins": 8,
+        "title": "Review: Read It, Call It, Now With a Press",
+        "note": "No new plays. 2 minutes, you tell me: what do you call against man, against a zone, against a press? Players answer, not coaches. Then 6 minutes on the floor at full speed. Man: one of our plays or 5 OUT. Zone: yell ZONE, attack the holes. Press: yell PRESS and run press break. 3 takes it out fast, 1 and 4 bring it up, 2 flashes middle, 5 runs long. Everyone repeats the call. Freeze and ask the point guard: what did you see, what did you call, why?",
+        "visual": {
+          "o": {
+            "3": [
+              280,
+              46
+            ],
+            "1": [
+              160,
+              230
+            ],
+            "4": [
+              400,
+              230
+            ],
+            "2": [
+              280,
+              320
+            ],
+            "5": [
+              470,
+              330
+            ]
+          },
+          "ball": [
+            296,
+            36
+          ],
+          "lines": [
+            {
+              "t": "pass",
+              "a": [
+                280,
+                36
+              ],
+              "b": [
+                160,
+                230
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                280,
+                320
+              ],
+              "b": [
+                280,
+                260
+              ]
+            },
+            {
+              "t": "cut",
+              "a": [
+                470,
+                330
+              ],
+              "b": [
+                470,
+                395
+              ]
+            }
+          ],
+          "d": {
+            "1": [
+              280,
+              90
+            ],
+            "2": [
+              235,
+              290
+            ],
+            "3": [
+              430,
+              290
+            ]
+          },
+          "c": {
+            "A": [
+              200,
+              200
+            ],
+            "B": [
+              350,
+              200
+            ],
+            "Head": [
+              515,
+              220
+            ]
+          },
+          "label": "Our baseline is at the top. They press? Yell PRESS. Past half in 8.",
+          "coach": "Head coach asks the three calls and makes players answer, then freezes to ask what did you see. Assistants A and B show man, a 2-3, or a press without warning."
+        }
+      },
+      {
+        "mins": 12,
+        "title": "Split Stations: Closeout and Recover / Footwork and USA Pivots",
+        "note": "Two groups, both run themselves, horn at the end. Returners at the main basket: Closeout and Recover. 6 minutes 1v1 closeouts from help, 2 dribbles, games to 3. Then 6 minutes 2v2 help and recover. Open kick-out is 3 and the defense runs. Force middle, never baseline. New guys at the far basket: Footwork Shooting and USA Pivots. Jump stop, pivot, rip through, shoot. Then add a closeout. Strong pivots beat a trap.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              330
+            ],
+            "2": [
+              468,
+              231
+            ]
+          },
+          "d": {
+            "1": [
+              280,
+              292,
+              "BALL"
+            ],
+            "2": [
+              385,
+              195,
+              "HELP"
+            ]
+          },
+          "ball": [
+            296,
+            344
+          ],
+          "pack": true,
+          "nobase": [
+            [
+              470,
+              150
+            ],
+            [
+              505,
+              160
+            ]
+          ],
+          "lines": [
+            {
+              "t": "dribble",
+              "a": [
+                268,
+                322
+              ],
+              "b": [
+                300,
+                215
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                300,
+                215
+              ],
+              "b": [
+                468,
+                231
+              ]
+            },
+            {
+              "t": "closeout",
+              "a": [
+                385,
+                195
+              ],
+              "b": [
+                452,
+                214
+              ]
+            }
+          ],
+          "c": {
+            "A": [
+              515,
+              330
+            ],
+            "B": [
+              60,
+              360
+            ],
+            "Head": [
+              280,
+              385
+            ]
+          },
+          "label": "Returners: help stops the drive, then close out short. New guys at the far basket: jump stop, pivot, shoot.",
+          "coach": "Assistant A with the Returners at the main basket: keeps score and calls any baseline drive or open kick-out. Assistant B with the New guys at the far basket: checks the jump stop and the pivot, then closes out on the shot. Head coach floats and blows the horn."
+        }
+      },
+      {
+        "mins": 30,
+        "title": "Scrimmage: Players Call It, Man, Zone or Press",
+        "note": "Team 1 vs Team 2. 4v4 with eight, coaches fill in for 5v5. Coaches call nothing. The point guard reads it and calls it out loud. Coaches change the defense every few trips: man, a 2-3, or a press after a made basket. Three 8-minute rounds, switch who brings it up each round. Last 6 minutes, Legacy rehearsal: down 4, 1:30 left, our ball, they press. Then up 3, 0:30 left, their ball. Pack line, force middle. Option A, scored: a basket off the right call is 2, a talked stop with a box out is 2, any other basket is 1. A turnover or no call costs 1. Option B, scrimmage graded on three things: a call on every trip, past half in under 8 seconds against the press, under 3 turnovers a team. Winners run the Victory Lap.",
+        "visual": {
+          "o": {
+            "1": [
+              280,
+              330
+            ],
+            "2": [
+              110,
+              231
+            ],
+            "3": [
+              450,
+              231
+            ],
+            "4": [
+              480,
+              80
+            ]
+          },
+          "d": {
+            "1": [
+              240,
+              205
+            ],
+            "2": [
+              320,
+              205
+            ],
+            "3": [
+              175,
+              130
+            ],
+            "4": [
+              385,
+              130
+            ]
+          },
+          "ball": [
+            296,
+            344
+          ],
+          "lines": [
+            {
+              "t": "cut",
+              "a": [
+                480,
+                80
+              ],
+              "b": [
+                420,
+                150
+              ]
+            },
+            {
+              "t": "pass",
+              "a": [
+                280,
+                330
+              ],
+              "b": [
+                280,
+                225
+              ]
+            }
+          ],
+          "c": {
+            "Head": [
+              515,
+              330
+            ],
+            "A": [
+              45,
+              330
+            ]
+          },
+          "label": "No calls from the bench. Man, zone or press: read it, call it, run it.",
+          "coach": "Head coach on the sideline picks Option A or B, keeps score, and only freezes to ask what did you see. Assistant A tells the defense man, zone or press every few trips and counts trips with no call. Assistant B counts turnovers and talked stops. If we're 5v5, both assistants step in and count out loud."
+        }
+      },
+      {
+        "mins": 10,
+        "title": "Pressure Free Throws",
+        "note": "Down 1, 20 seconds left, after Syracuse and a long scrimmage. This is that shot. Everyone shoots 2, team says the shooter's name. Round 1: any miss, the whole team runs. Round 2, Earn Your Lap: make both and run the Victory Lap. Count the tally. Champion picks the next Circle Up question. Break the huddle.",
+        "visual": {
+          "lane": true,
+          "o": {
+            "1": [
+              280,
+              230
+            ]
+          },
+          "ball": [
+            280,
+            230
+          ],
+          "c": {
+            "Head": [
+              400,
+              260
+            ]
+          },
+          "coach": "Head coach off the lane with the tally and today's counts from the assistants. Break the huddle. Assistants rebound and collect balls."
+        }
+      }
+    ],
+    "extras": [
+      {
+        "title": "Knockout",
+        "note": "2 balls. Free throw line, then elbow, then top of the key 3."
+      },
+      {
+        "title": "Full Court Layup Competition",
+        "note": "2 minutes: drive layups then a 3, team score. Beat the record."
+      }
+    ],
+    "announce": "Thursday Dec 31 is New Year's Eve. We'll confirm in the group chat if we practice. If not, next practice is Sunday Jan 3, 4:00 PM. First game back is Tuesday Jan 5 at Legacy, 5:30. Can't make it? Tell us before, or your minutes get limited. Player Course is live at datakyle.github.io/Coach-OS/#learn. Pressure Shooting tally is still live.",
+    "updated": 1798505920382
   }
 ]
